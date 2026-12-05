@@ -1,0 +1,1621 @@
+model,campaign_id,family,recon_start,onset,first_alarm_t,lead_time,detected
+RAG-Forecaster (Adaptive Conformal),2551,DoS,27,31,29,2.0,True
+RAG-Forecaster (Adaptive Conformal),2552,DoS,33,44,41,3.0,True
+RAG-Forecaster (Adaptive Conformal),2553,DoS,30,40,32,8.0,True
+RAG-Forecaster (Adaptive Conformal),2554,DoS,28,38,35,3.0,True
+RAG-Forecaster (Adaptive Conformal),2555,Web,23,31,29,2.0,True
+RAG-Forecaster (Adaptive Conformal),2556,BruteForce,22,28,27,1.0,True
+RAG-Forecaster (Adaptive Conformal),2559,Web,21,31,22,9.0,True
+RAG-Forecaster (Adaptive Conformal),2561,DoS,34,41,38,3.0,True
+RAG-Forecaster (Adaptive Conformal),2562,Web,26,37,35,2.0,True
+RAG-Forecaster (Adaptive Conformal),2563,DoS,28,34,33,1.0,True
+RAG-Forecaster (Adaptive Conformal),2565,Web,39,46,40,6.0,True
+RAG-Forecaster (Adaptive Conformal),2566,BruteForce,36,43,40,3.0,True
+RAG-Forecaster (Adaptive Conformal),2568,BruteForce,30,35,32,3.0,True
+RAG-Forecaster (Adaptive Conformal),2569,DoS,37,44,-1,,False
+RAG-Forecaster (Adaptive Conformal),2570,BruteForce,39,45,42,3.0,True
+RAG-Forecaster (Adaptive Conformal),2571,Mirai,25,29,28,1.0,True
+RAG-Forecaster (Adaptive Conformal),2572,DDoS,29,40,32,8.0,True
+RAG-Forecaster (Adaptive Conformal),2573,Mirai,34,38,-1,,False
+RAG-Forecaster (Adaptive Conformal),2574,BruteForce,28,33,31,2.0,True
+RAG-Forecaster (Adaptive Conformal),2576,DoS,23,29,28,1.0,True
+RAG-Forecaster (Adaptive Conformal),2577,Spoofing,39,50,43,7.0,True
+RAG-Forecaster (Adaptive Conformal),2578,Mirai,25,31,27,4.0,True
+RAG-Forecaster (Adaptive Conformal),2579,Web,36,42,40,2.0,True
+RAG-Forecaster (Adaptive Conformal),2580,DoS,27,34,33,1.0,True
+RAG-Forecaster (Adaptive Conformal),2582,BruteForce,39,49,40,9.0,True
+RAG-Forecaster (Adaptive Conformal),2583,DoS,40,45,41,4.0,True
+RAG-Forecaster (Adaptive Conformal),2584,DoS,38,44,43,1.0,True
+RAG-Forecaster (Adaptive Conformal),2585,DDoS,20,31,23,8.0,True
+RAG-Forecaster (Adaptive Conformal),2586,Spoofing,36,45,38,7.0,True
+RAG-Forecaster (Adaptive Conformal),2587,BruteForce,29,37,-1,,False
+RAG-Forecaster (Adaptive Conformal),2588,DDoS,27,35,32,3.0,True
+RAG-Forecaster (Adaptive Conformal),2589,DDoS,20,24,23,1.0,True
+RAG-Forecaster (Adaptive Conformal),2590,DoS,28,36,29,7.0,True
+RAG-Forecaster (Adaptive Conformal),2591,Mirai,21,33,23,10.0,True
+RAG-Forecaster (Adaptive Conformal),2594,DoS,26,38,34,4.0,True
+RAG-Forecaster (Adaptive Conformal),2595,BruteForce,24,29,28,1.0,True
+RAG-Forecaster (Adaptive Conformal),2596,DoS,38,49,41,8.0,True
+RAG-Forecaster (Adaptive Conformal),2597,Spoofing,25,33,31,2.0,True
+RAG-Forecaster (Adaptive Conformal),2598,DDoS,22,28,-1,,False
+RAG-Forecaster (Adaptive Conformal),2599,Mirai,32,38,36,2.0,True
+RAG-Forecaster (Adaptive Conformal),2600,BruteForce,25,31,-1,,False
+RAG-Forecaster (Adaptive Conformal),2601,Web,22,31,27,4.0,True
+RAG-Forecaster (Adaptive Conformal),2602,DoS,36,46,39,7.0,True
+RAG-Forecaster (Adaptive Conformal),2603,DoS,26,32,30,2.0,True
+RAG-Forecaster (Adaptive Conformal),2604,BruteForce,32,37,34,3.0,True
+RAG-Forecaster (Adaptive Conformal),2605,DoS,34,41,39,2.0,True
+RAG-Forecaster (Adaptive Conformal),2606,DDoS,35,43,37,6.0,True
+RAG-Forecaster (Adaptive Conformal),2607,Web,34,44,37,7.0,True
+RAG-Forecaster (Adaptive Conformal),2609,Mirai,34,46,36,10.0,True
+RAG-Forecaster (Adaptive Conformal),2610,Mirai,31,41,39,2.0,True
+RAG-Forecaster (Adaptive Conformal),2612,DoS,30,42,33,9.0,True
+RAG-Forecaster (Adaptive Conformal),2613,BruteForce,26,32,29,3.0,True
+RAG-Forecaster (Adaptive Conformal),2614,Mirai,38,50,41,9.0,True
+RAG-Forecaster (Adaptive Conformal),2615,DoS,40,47,46,1.0,True
+RAG-Forecaster (Adaptive Conformal),2616,Web,28,32,-1,,False
+RAG-Forecaster (Adaptive Conformal),2618,Mirai,30,37,33,4.0,True
+RAG-Forecaster (Adaptive Conformal),2619,Web,24,32,28,4.0,True
+RAG-Forecaster (Adaptive Conformal),2622,DDoS,21,26,24,2.0,True
+RAG-Forecaster (Adaptive Conformal),2623,DDoS,29,35,33,2.0,True
+RAG-Forecaster (Adaptive Conformal),2624,Mirai,24,30,28,2.0,True
+RAG-Forecaster (Adaptive Conformal),2625,Web,21,27,24,3.0,True
+RAG-Forecaster (Adaptive Conformal),2626,Mirai,30,39,31,8.0,True
+RAG-Forecaster (Adaptive Conformal),2627,BruteForce,37,46,41,5.0,True
+RAG-Forecaster (Adaptive Conformal),2628,Mirai,21,32,28,4.0,True
+RAG-Forecaster (Adaptive Conformal),2630,Web,32,41,33,8.0,True
+RAG-Forecaster (Adaptive Conformal),2631,Spoofing,24,30,26,4.0,True
+RAG-Forecaster (Adaptive Conformal),2632,Mirai,28,35,31,4.0,True
+RAG-Forecaster (Adaptive Conformal),2633,Web,33,44,34,10.0,True
+RAG-Forecaster (Adaptive Conformal),2634,BruteForce,28,38,35,3.0,True
+RAG-Forecaster (Adaptive Conformal),2635,DoS,31,41,39,2.0,True
+RAG-Forecaster (Adaptive Conformal),2636,Web,27,38,31,7.0,True
+RAG-Forecaster (Adaptive Conformal),2638,Mirai,21,32,27,5.0,True
+RAG-Forecaster (Adaptive Conformal),2639,Spoofing,27,38,30,8.0,True
+RAG-Forecaster (Adaptive Conformal),2640,DoS,31,39,34,5.0,True
+RAG-Forecaster (Adaptive Conformal),2641,DDoS,36,43,38,5.0,True
+RAG-Forecaster (Adaptive Conformal),2642,BruteForce,23,28,25,3.0,True
+RAG-Forecaster (Adaptive Conformal),2643,Mirai,27,31,30,1.0,True
+RAG-Forecaster (Adaptive Conformal),2644,Web,21,31,22,9.0,True
+RAG-Forecaster (Adaptive Conformal),2645,DoS,30,38,36,2.0,True
+RAG-Forecaster (Adaptive Conformal),2646,DDoS,33,40,36,4.0,True
+RAG-Forecaster (Adaptive Conformal),2648,Spoofing,32,36,34,2.0,True
+RAG-Forecaster (Adaptive Conformal),2649,Mirai,35,41,38,3.0,True
+RAG-Forecaster (Adaptive Conformal),2651,Mirai,37,46,40,6.0,True
+RAG-Forecaster (Adaptive Conformal),2652,DoS,35,47,40,7.0,True
+RAG-Forecaster (Adaptive Conformal),2653,DDoS,40,46,41,5.0,True
+RAG-Forecaster (Adaptive Conformal),2654,DoS,38,48,39,9.0,True
+RAG-Forecaster (Adaptive Conformal),2655,Web,27,37,30,7.0,True
+RAG-Forecaster (Adaptive Conformal),2657,Spoofing,26,36,32,4.0,True
+RAG-Forecaster (Adaptive Conformal),2658,DoS,40,46,43,3.0,True
+RAG-Forecaster (Adaptive Conformal),2659,Mirai,32,43,35,8.0,True
+RAG-Forecaster (Adaptive Conformal),2660,Web,36,42,37,5.0,True
+RAG-Forecaster (Adaptive Conformal),2662,Spoofing,30,39,31,8.0,True
+RAG-Forecaster (Adaptive Conformal),2666,BruteForce,25,29,26,3.0,True
+RAG-Forecaster (Adaptive Conformal),2668,Web,27,39,29,10.0,True
+RAG-Forecaster (Adaptive Conformal),2669,Mirai,22,27,24,3.0,True
+RAG-Forecaster (Adaptive Conformal),2671,Web,27,38,31,7.0,True
+RAG-Forecaster (Adaptive Conformal),2673,Spoofing,37,42,-1,,False
+RAG-Forecaster (Adaptive Conformal),2674,Mirai,26,32,-1,,False
+RAG-Forecaster (Adaptive Conformal),2676,DDoS,27,36,28,8.0,True
+RAG-Forecaster (Adaptive Conformal),2677,Spoofing,24,29,28,1.0,True
+RAG-Forecaster (Adaptive Conformal),2679,Mirai,25,32,28,4.0,True
+RAG-Forecaster (Adaptive Conformal),2680,DoS,34,44,38,6.0,True
+RAG-Forecaster (Adaptive Conformal),2683,Spoofing,28,33,-1,,False
+RAG-Forecaster (Adaptive Conformal),2684,Mirai,35,44,38,6.0,True
+RAG-Forecaster (Adaptive Conformal),2686,Mirai,35,43,38,5.0,True
+RAG-Forecaster (Adaptive Conformal),2687,BruteForce,30,40,34,6.0,True
+RAG-Forecaster (Adaptive Conformal),2691,BruteForce,23,32,28,4.0,True
+RAG-Forecaster (Adaptive Conformal),2694,DDoS,25,34,26,8.0,True
+RAG-Forecaster (Adaptive Conformal),2695,Spoofing,24,36,28,8.0,True
+RAG-Forecaster (Adaptive Conformal),2696,Mirai,25,32,28,4.0,True
+RAG-Forecaster (Adaptive Conformal),2699,Web,32,38,36,2.0,True
+RAG-Forecaster (Adaptive Conformal),2700,DoS,20,25,23,2.0,True
+RAG-Forecaster (Adaptive Conformal),2701,Spoofing,29,40,34,6.0,True
+RAG-Forecaster (Adaptive Conformal),2702,DoS,33,38,35,3.0,True
+RAG-Forecaster (Adaptive Conformal),2703,Mirai,37,45,38,7.0,True
+RAG-Forecaster (Adaptive Conformal),2704,Mirai,30,39,35,4.0,True
+RAG-Forecaster (Adaptive Conformal),2706,DDoS,35,46,37,9.0,True
+RAG-Forecaster (Adaptive Conformal),2707,BruteForce,32,36,34,2.0,True
+RAG-Forecaster (Adaptive Conformal),2708,Web,24,32,28,4.0,True
+RAG-Forecaster (Adaptive Conformal),2709,DDoS,27,33,27,6.0,True
+RAG-Forecaster (Adaptive Conformal),2710,Mirai,34,43,39,4.0,True
+RAG-Forecaster (Adaptive Conformal),2711,BruteForce,29,36,31,5.0,True
+RAG-Forecaster (Adaptive Conformal),2712,Spoofing,28,39,31,8.0,True
+RAG-Forecaster (Adaptive Conformal),2713,Web,31,40,32,8.0,True
+RAG-Forecaster (Adaptive Conformal),2716,DDoS,37,43,39,4.0,True
+RAG-Forecaster (Adaptive Conformal),2717,Spoofing,24,34,27,7.0,True
+RAG-Forecaster (Adaptive Conformal),2718,Spoofing,37,49,43,6.0,True
+RAG-Forecaster (Adaptive Conformal),2719,Mirai,28,40,35,5.0,True
+RAG-Forecaster (Adaptive Conformal),2720,Mirai,29,33,-1,,False
+RAG-Forecaster (Adaptive Conformal),2721,DDoS,20,31,28,3.0,True
+RAG-Forecaster (Adaptive Conformal),2722,Spoofing,25,33,31,2.0,True
+RAG-Forecaster (Adaptive Conformal),2724,Spoofing,22,34,26,8.0,True
+RAG-Forecaster (Adaptive Conformal),2725,Mirai,36,48,45,3.0,True
+RAG-Forecaster (Adaptive Conformal),2726,DDoS,39,49,43,6.0,True
+RAG-Forecaster (Adaptive Conformal),2727,DDoS,21,27,-1,,False
+RAG-Forecaster (Adaptive Conformal),2728,BruteForce,31,37,34,3.0,True
+RAG-Forecaster (Adaptive Conformal),2729,Spoofing,37,49,39,10.0,True
+RAG-Forecaster (Adaptive Conformal),2730,Spoofing,39,43,41,2.0,True
+RAG-Forecaster (Adaptive Conformal),2731,Spoofing,38,42,41,1.0,True
+RAG-Forecaster (Adaptive Conformal),2732,Web,22,33,28,5.0,True
+RAG-Forecaster (Adaptive Conformal),2733,Mirai,36,41,38,3.0,True
+RAG-Forecaster (Adaptive Conformal),2734,DoS,22,31,23,8.0,True
+RAG-Forecaster (Adaptive Conformal),2737,BruteForce,23,27,-1,,False
+RAG-Forecaster (Adaptive Conformal),2738,Mirai,23,29,25,4.0,True
+RAG-Forecaster (Adaptive Conformal),2740,DDoS,26,37,31,6.0,True
+RAG-Forecaster (Adaptive Conformal),2743,Web,29,33,30,3.0,True
+RAG-Forecaster (Adaptive Conformal),2745,DDoS,30,35,33,2.0,True
+RAG-Forecaster (Adaptive Conformal),2746,Spoofing,38,48,43,5.0,True
+RAG-Forecaster (Adaptive Conformal),2747,DDoS,22,34,23,11.0,True
+RAG-Forecaster (Adaptive Conformal),2748,Spoofing,28,33,30,3.0,True
+RAG-Forecaster (Adaptive Conformal),2749,Mirai,20,32,24,8.0,True
+RAG-Forecaster (Adaptive Conformal),2750,BruteForce,22,34,26,8.0,True
+RAG-Forecaster (Adaptive Conformal),2751,DoS,33,38,36,2.0,True
+RAG-Forecaster (Adaptive Conformal),2752,Mirai,22,28,24,4.0,True
+RAG-Forecaster (Adaptive Conformal),2753,DoS,27,33,31,2.0,True
+RAG-Forecaster (Adaptive Conformal),2755,DDoS,22,31,26,5.0,True
+RAG-Forecaster (Adaptive Conformal),2757,Mirai,22,29,27,2.0,True
+RAG-Forecaster (Adaptive Conformal),2758,DDoS,23,34,29,5.0,True
+RAG-Forecaster (Adaptive Conformal),2759,Spoofing,21,30,25,5.0,True
+RAG-Forecaster (Adaptive Conformal),2760,Mirai,22,30,23,7.0,True
+RAG-Forecaster (Adaptive Conformal),2762,Web,39,46,44,2.0,True
+RAG-Forecaster (Adaptive Conformal),2763,DDoS,28,39,37,2.0,True
+RAG-Forecaster (Adaptive Conformal),2765,DoS,40,48,44,4.0,True
+RAG-Forecaster (Adaptive Conformal),2766,DDoS,25,36,26,10.0,True
+RAG-Forecaster (Adaptive Conformal),2767,Web,23,31,-1,,False
+RAG-Forecaster (Adaptive Conformal),2769,BruteForce,37,47,43,4.0,True
+RAG-Forecaster (Adaptive Conformal),2770,Mirai,39,47,44,3.0,True
+RAG-Forecaster (Adaptive Conformal),2773,Web,28,34,30,4.0,True
+RAG-Forecaster (Adaptive Conformal),2775,Mirai,40,52,45,7.0,True
+RAG-Forecaster (Adaptive Conformal),2777,Web,32,38,36,2.0,True
+RAG-Forecaster (Adaptive Conformal),2779,BruteForce,25,29,28,1.0,True
+RAG-Forecaster (Adaptive Conformal),2780,Mirai,25,35,27,8.0,True
+RAG-Forecaster (Adaptive Conformal),2781,Mirai,38,48,43,5.0,True
+RAG-Forecaster (Adaptive Conformal),2782,DDoS,20,26,-1,,False
+RAG-Forecaster (Adaptive Conformal),2783,DoS,30,34,33,1.0,True
+RAG-Forecaster (Adaptive Conformal),2784,Spoofing,34,41,38,3.0,True
+RAG-Forecaster (Adaptive Conformal),2785,Mirai,32,41,39,2.0,True
+RAG-Forecaster (Adaptive Conformal),2786,DDoS,27,34,28,6.0,True
+RAG-Forecaster (Adaptive Conformal),2788,DoS,20,27,22,5.0,True
+RAG-Forecaster (Adaptive Conformal),2790,DDoS,28,34,31,3.0,True
+RAG-Forecaster (Adaptive Conformal),2791,Mirai,25,30,27,3.0,True
+RAG-Forecaster (Adaptive Conformal),2792,DoS,32,37,36,1.0,True
+RAG-Forecaster (Adaptive Conformal),2793,Spoofing,39,45,42,3.0,True
+RAG-Forecaster (Adaptive Conformal),2794,Web,38,48,41,7.0,True
+RAG-Forecaster (Adaptive Conformal),2795,DoS,23,31,30,1.0,True
+RAG-Forecaster (Adaptive Conformal),2796,Web,33,38,34,4.0,True
+RAG-Forecaster (Adaptive Conformal),2798,BruteForce,34,39,37,2.0,True
+RAG-Forecaster (Adaptive Conformal),2801,BruteForce,28,37,30,7.0,True
+RAG-Forecaster (Adaptive Conformal),2802,Spoofing,32,37,35,2.0,True
+RAG-Forecaster (Adaptive Conformal),2803,Mirai,26,32,27,5.0,True
+RAG-Forecaster (Adaptive Conformal),2806,Web,25,36,26,10.0,True
+RAG-Forecaster (Adaptive Conformal),2807,Spoofing,33,44,38,6.0,True
+RAG-Forecaster (Adaptive Conformal),2808,DoS,23,34,25,9.0,True
+RAG-Forecaster (Adaptive Conformal),2809,Spoofing,36,42,39,3.0,True
+RAG-Forecaster (Adaptive Conformal),2813,Spoofing,40,50,40,10.0,True
+RAG-Forecaster (Adaptive Conformal),2814,Spoofing,25,29,28,1.0,True
+RAG-Forecaster (Adaptive Conformal),2815,Mirai,29,36,34,2.0,True
+RAG-Forecaster (Adaptive Conformal),2817,DoS,21,30,22,8.0,True
+RAG-Forecaster (Adaptive Conformal),2819,Web,27,36,27,9.0,True
+RAG-Forecaster (Adaptive Conformal),2820,Spoofing,32,43,39,4.0,True
+RAG-Forecaster (Adaptive Conformal),2821,DoS,30,40,31,9.0,True
+RAG-Forecaster (Adaptive Conformal),2822,DDoS,24,36,31,5.0,True
+RAG-Forecaster (Adaptive Conformal),2824,Mirai,33,43,39,4.0,True
+RAG-Forecaster (Adaptive Conformal),2826,Mirai,40,50,45,5.0,True
+RAG-Forecaster (Adaptive Conformal),2827,DDoS,35,43,38,5.0,True
+RAG-Forecaster (Adaptive Conformal),2828,DoS,28,33,32,1.0,True
+RAG-Forecaster (Adaptive Conformal),2829,BruteForce,36,48,40,8.0,True
+RAG-Forecaster (Adaptive Conformal),2830,Web,32,43,41,2.0,True
+RAG-Forecaster (Adaptive Conformal),2831,DoS,24,36,28,8.0,True
+RAG-Forecaster (Adaptive Conformal),2832,DoS,35,40,38,2.0,True
+RAG-Forecaster (Adaptive Conformal),2834,DoS,38,48,40,8.0,True
+RAG-Forecaster (Adaptive Conformal),2835,Web,36,48,44,4.0,True
+RAG-Forecaster (Adaptive Conformal),2836,Spoofing,35,47,38,9.0,True
+RAG-Forecaster (Adaptive Conformal),2837,Mirai,23,27,-1,,False
+RAG-Forecaster (Adaptive Conformal),2838,Mirai,23,27,-1,,False
+RAG-Forecaster (Adaptive Conformal),2839,DDoS,24,33,27,6.0,True
+RAG-Forecaster (Adaptive Conformal),2841,Spoofing,21,31,27,4.0,True
+RAG-Forecaster (Adaptive Conformal),2842,BruteForce,27,31,29,2.0,True
+RAG-Forecaster (Adaptive Conformal),2843,BruteForce,34,43,36,7.0,True
+RAG-Forecaster (Adaptive Conformal),2844,BruteForce,24,34,26,8.0,True
+RAG-Forecaster (Adaptive Conformal),2846,DDoS,33,37,-1,,False
+RAG-Forecaster (Adaptive Conformal),2847,BruteForce,30,37,32,5.0,True
+RAG-Forecaster (Adaptive Conformal),2848,DoS,36,45,39,6.0,True
+RAG-Forecaster (Adaptive Conformal),2850,Web,36,43,-1,,False
+RAG-Forecaster (Adaptive Conformal),2851,DDoS,32,39,33,6.0,True
+RAG-Forecaster (Adaptive Conformal),2853,DoS,32,42,39,3.0,True
+RAG-Forecaster (Adaptive Conformal),2858,Spoofing,39,51,40,11.0,True
+RAG-Forecaster (Adaptive Conformal),2859,BruteForce,30,38,-1,,False
+RAG-Forecaster (Adaptive Conformal),2862,BruteForce,30,34,-1,,False
+RAG-Forecaster (Adaptive Conformal),2863,Spoofing,21,27,23,4.0,True
+RAG-Forecaster (Adaptive Conformal),2864,DoS,40,48,43,5.0,True
+RAG-Forecaster (Adaptive Conformal),2865,DoS,39,50,40,10.0,True
+RAG-Forecaster (Adaptive Conformal),2867,BruteForce,27,31,30,1.0,True
+RAG-Forecaster (Adaptive Conformal),2868,Mirai,40,52,43,9.0,True
+RAG-Forecaster (Adaptive Conformal),2869,Mirai,38,49,43,6.0,True
+RAG-Forecaster (Adaptive Conformal),2870,Mirai,35,41,-1,,False
+RAG-Forecaster (Adaptive Conformal),2872,BruteForce,26,37,30,7.0,True
+RAG-Forecaster (Adaptive Conformal),2873,Spoofing,24,36,32,4.0,True
+RAG-Forecaster (Adaptive Conformal),2874,Spoofing,21,33,25,8.0,True
+RAG-Forecaster (Adaptive Conformal),2875,Spoofing,26,32,31,1.0,True
+RAG-Forecaster (Adaptive Conformal),2876,Spoofing,38,50,46,4.0,True
+RAG-Forecaster (Adaptive Conformal),2877,DoS,32,38,34,4.0,True
+RAG-Forecaster (Adaptive Conformal),2878,Web,30,36,32,4.0,True
+RAG-Forecaster (Adaptive Conformal),2879,Web,35,47,39,8.0,True
+RAG-Forecaster (Adaptive Conformal),2881,Mirai,36,45,40,5.0,True
+RAG-Forecaster (Adaptive Conformal),2882,Web,37,46,38,8.0,True
+RAG-Forecaster (Adaptive Conformal),2883,BruteForce,31,43,35,8.0,True
+RAG-Forecaster (Adaptive Conformal),2884,Spoofing,28,40,29,11.0,True
+RAG-Forecaster (Adaptive Conformal),2885,DoS,38,48,44,4.0,True
+RAG-Forecaster (Adaptive Conformal),2887,Mirai,40,47,44,3.0,True
+RAG-Forecaster (Adaptive Conformal),2888,Mirai,26,38,28,10.0,True
+RAG-Forecaster (Adaptive Conformal),2891,Spoofing,27,34,-1,,False
+RAG-Forecaster (Adaptive Conformal),2892,Web,29,37,34,3.0,True
+RAG-Forecaster (Adaptive Conformal),2893,Web,27,35,32,3.0,True
+RAG-Forecaster (Adaptive Conformal),2896,BruteForce,33,37,35,2.0,True
+RAG-Forecaster (Adaptive Conformal),2898,Mirai,23,31,23,8.0,True
+RAG-Forecaster (Adaptive Conformal),2900,Web,23,35,26,9.0,True
+RAG-Forecaster (Adaptive Conformal),2901,Spoofing,23,27,-1,,False
+RAG-Forecaster (Adaptive Conformal),2902,BruteForce,21,25,23,2.0,True
+RAG-Forecaster (Adaptive Conformal),2903,DoS,30,42,33,9.0,True
+RAG-Forecaster (Adaptive Conformal),2904,Web,35,44,-1,,False
+RAG-Forecaster (Adaptive Conformal),2905,DoS,36,44,38,6.0,True
+RAG-Forecaster (Adaptive Conformal),2906,Spoofing,38,43,42,1.0,True
+RAG-Forecaster (Adaptive Conformal),2907,DoS,26,38,33,5.0,True
+RAG-Forecaster (Adaptive Conformal),2908,DoS,24,35,32,3.0,True
+RAG-Forecaster (Adaptive Conformal),2909,DDoS,31,40,37,3.0,True
+RAG-Forecaster (Adaptive Conformal),2910,Spoofing,25,32,-1,,False
+RAG-Forecaster (Adaptive Conformal),2911,Mirai,26,36,28,8.0,True
+RAG-Forecaster (Adaptive Conformal),2913,BruteForce,31,39,37,2.0,True
+RAG-Forecaster (Adaptive Conformal),2915,Mirai,20,27,23,4.0,True
+RAG-Forecaster (Adaptive Conformal),2916,DoS,37,49,44,5.0,True
+RAG-Forecaster (Adaptive Conformal),2917,DoS,31,42,35,7.0,True
+RAG-Forecaster (Adaptive Conformal),2919,Mirai,29,37,35,2.0,True
+RAG-Forecaster (Adaptive Conformal),2921,Web,36,45,42,3.0,True
+RAG-Forecaster (Adaptive Conformal),2922,Mirai,26,36,30,6.0,True
+RAG-Forecaster (Adaptive Conformal),2923,BruteForce,34,46,41,5.0,True
+RAG-Forecaster (Adaptive Conformal),2924,BruteForce,22,29,26,3.0,True
+RAG-Forecaster (Adaptive Conformal),2925,Spoofing,20,25,-1,,False
+RAG-Forecaster (Adaptive Conformal),2926,BruteForce,21,28,22,6.0,True
+RAG-Forecaster (Adaptive Conformal),2928,Mirai,22,31,27,4.0,True
+RAG-Forecaster (Adaptive Conformal),2932,BruteForce,25,35,29,6.0,True
+RAG-Forecaster (Adaptive Conformal),2934,DDoS,26,37,29,8.0,True
+RAG-Forecaster (Adaptive Conformal),2935,Web,31,35,33,2.0,True
+RAG-Forecaster (Adaptive Conformal),2936,DoS,25,32,30,2.0,True
+RAG-Forecaster (Adaptive Conformal),2937,BruteForce,36,43,41,2.0,True
+RAG-Forecaster (Adaptive Conformal),2941,Web,20,32,21,11.0,True
+RAG-Forecaster (Adaptive Conformal),2944,DoS,23,29,26,3.0,True
+RAG-Forecaster (Adaptive Conformal),2945,Spoofing,35,44,37,7.0,True
+RAG-Forecaster (Adaptive Conformal),2948,Web,21,30,23,7.0,True
+RAG-Forecaster (Adaptive Conformal),2951,BruteForce,28,35,34,1.0,True
+RAG-Forecaster (Adaptive Conformal),2956,Spoofing,20,24,21,3.0,True
+RAG-Forecaster (Adaptive Conformal),2957,Mirai,35,47,39,8.0,True
+RAG-Forecaster (Adaptive Conformal),2958,Mirai,27,32,29,3.0,True
+RAG-Forecaster (Adaptive Conformal),2959,Spoofing,37,43,40,3.0,True
+RAG-Forecaster (Adaptive Conformal),2961,Mirai,30,34,-1,,False
+RAG-Forecaster (Adaptive Conformal),2962,DoS,32,42,34,8.0,True
+RAG-Forecaster (Adaptive Conformal),2963,DoS,39,49,45,4.0,True
+RAG-Forecaster (Adaptive Conformal),2964,Spoofing,24,28,-1,,False
+RAG-Forecaster (Adaptive Conformal),2965,DDoS,28,40,30,10.0,True
+RAG-Forecaster (Adaptive Conformal),2966,Spoofing,30,38,36,2.0,True
+RAG-Forecaster (Adaptive Conformal),2968,Spoofing,21,32,26,6.0,True
+RAG-Forecaster (Adaptive Conformal),2969,DoS,31,37,35,2.0,True
+RAG-Forecaster (Adaptive Conformal),2972,Web,24,29,26,3.0,True
+RAG-Forecaster (Adaptive Conformal),2974,DoS,27,38,33,5.0,True
+RAG-Forecaster (Adaptive Conformal),2975,Spoofing,22,30,26,4.0,True
+RAG-Forecaster (Adaptive Conformal),2976,DoS,23,29,27,2.0,True
+RAG-Forecaster (Adaptive Conformal),2977,DDoS,22,32,26,6.0,True
+RAG-Forecaster (Adaptive Conformal),2978,DDoS,28,37,33,4.0,True
+RAG-Forecaster (Adaptive Conformal),2979,DDoS,31,40,34,6.0,True
+RAG-Forecaster (Adaptive Conformal),2980,Mirai,20,26,21,5.0,True
+RAG-Forecaster (Adaptive Conformal),2981,DDoS,21,26,24,2.0,True
+RAG-Forecaster (Adaptive Conformal),2982,DDoS,26,32,-1,,False
+RAG-Forecaster (Adaptive Conformal),2984,Web,29,33,31,2.0,True
+RAG-Forecaster (Adaptive Conformal),2986,Spoofing,29,39,35,4.0,True
+RAG-Forecaster (Adaptive Conformal),2987,DDoS,40,49,43,6.0,True
+RAG-Forecaster (Adaptive Conformal),2990,DDoS,34,45,37,8.0,True
+RAG-Forecaster (Adaptive Conformal),2991,Spoofing,37,44,-1,,False
+RAG-Forecaster (Adaptive Conformal),2993,Spoofing,24,35,31,4.0,True
+RAG-Forecaster (Adaptive Conformal),2994,BruteForce,34,45,36,9.0,True
+RAG-Forecaster (Adaptive Conformal),2995,Spoofing,32,42,36,6.0,True
+RAG-Forecaster (Adaptive Conformal),2996,Web,39,43,42,1.0,True
+RAG-Forecaster (Adaptive Conformal),2997,DoS,25,36,29,7.0,True
+RAG-Forecaster (Adaptive Conformal),2998,BruteForce,26,38,27,11.0,True
+RAG-Forecaster (Adaptive Conformal),2999,Web,22,29,28,1.0,True
+RAG-Forecaster (Static Conformal),2551,DoS,27,31,29,2.0,True
+RAG-Forecaster (Static Conformal),2552,DoS,33,44,41,3.0,True
+RAG-Forecaster (Static Conformal),2553,DoS,30,40,32,8.0,True
+RAG-Forecaster (Static Conformal),2554,DoS,28,38,30,8.0,True
+RAG-Forecaster (Static Conformal),2555,Web,23,31,26,5.0,True
+RAG-Forecaster (Static Conformal),2556,BruteForce,22,28,27,1.0,True
+RAG-Forecaster (Static Conformal),2559,Web,21,31,24,7.0,True
+RAG-Forecaster (Static Conformal),2561,DoS,34,41,37,4.0,True
+RAG-Forecaster (Static Conformal),2562,Web,26,37,30,7.0,True
+RAG-Forecaster (Static Conformal),2563,DoS,28,34,31,3.0,True
+RAG-Forecaster (Static Conformal),2565,Web,39,46,40,6.0,True
+RAG-Forecaster (Static Conformal),2566,BruteForce,36,43,40,3.0,True
+RAG-Forecaster (Static Conformal),2568,BruteForce,30,35,32,3.0,True
+RAG-Forecaster (Static Conformal),2569,DoS,37,44,-1,,False
+RAG-Forecaster (Static Conformal),2570,BruteForce,39,45,42,3.0,True
+RAG-Forecaster (Static Conformal),2571,Mirai,25,29,28,1.0,True
+RAG-Forecaster (Static Conformal),2572,DDoS,29,40,32,8.0,True
+RAG-Forecaster (Static Conformal),2573,Mirai,34,38,-1,,False
+RAG-Forecaster (Static Conformal),2574,BruteForce,28,33,31,2.0,True
+RAG-Forecaster (Static Conformal),2576,DoS,23,29,28,1.0,True
+RAG-Forecaster (Static Conformal),2577,Spoofing,39,50,43,7.0,True
+RAG-Forecaster (Static Conformal),2578,Mirai,25,31,27,4.0,True
+RAG-Forecaster (Static Conformal),2579,Web,36,42,40,2.0,True
+RAG-Forecaster (Static Conformal),2580,DoS,27,34,33,1.0,True
+RAG-Forecaster (Static Conformal),2582,BruteForce,39,49,43,6.0,True
+RAG-Forecaster (Static Conformal),2583,DoS,40,45,41,4.0,True
+RAG-Forecaster (Static Conformal),2584,DoS,38,44,43,1.0,True
+RAG-Forecaster (Static Conformal),2585,DDoS,20,31,23,8.0,True
+RAG-Forecaster (Static Conformal),2586,Spoofing,36,45,38,7.0,True
+RAG-Forecaster (Static Conformal),2587,BruteForce,29,37,-1,,False
+RAG-Forecaster (Static Conformal),2588,DDoS,27,35,32,3.0,True
+RAG-Forecaster (Static Conformal),2589,DDoS,20,24,-1,,False
+RAG-Forecaster (Static Conformal),2590,DoS,28,36,29,7.0,True
+RAG-Forecaster (Static Conformal),2591,Mirai,21,33,24,9.0,True
+RAG-Forecaster (Static Conformal),2594,DoS,26,38,34,4.0,True
+RAG-Forecaster (Static Conformal),2595,BruteForce,24,29,27,2.0,True
+RAG-Forecaster (Static Conformal),2596,DoS,38,49,41,8.0,True
+RAG-Forecaster (Static Conformal),2597,Spoofing,25,33,30,3.0,True
+RAG-Forecaster (Static Conformal),2598,DDoS,22,28,-1,,False
+RAG-Forecaster (Static Conformal),2599,Mirai,32,38,34,4.0,True
+RAG-Forecaster (Static Conformal),2600,BruteForce,25,31,29,2.0,True
+RAG-Forecaster (Static Conformal),2601,Web,22,31,27,4.0,True
+RAG-Forecaster (Static Conformal),2602,DoS,36,46,44,2.0,True
+RAG-Forecaster (Static Conformal),2603,DoS,26,32,30,2.0,True
+RAG-Forecaster (Static Conformal),2604,BruteForce,32,37,34,3.0,True
+RAG-Forecaster (Static Conformal),2605,DoS,34,41,39,2.0,True
+RAG-Forecaster (Static Conformal),2606,DDoS,35,43,37,6.0,True
+RAG-Forecaster (Static Conformal),2607,Web,34,44,37,7.0,True
+RAG-Forecaster (Static Conformal),2609,Mirai,34,46,36,10.0,True
+RAG-Forecaster (Static Conformal),2610,Mirai,31,41,38,3.0,True
+RAG-Forecaster (Static Conformal),2612,DoS,30,42,31,11.0,True
+RAG-Forecaster (Static Conformal),2613,BruteForce,26,32,29,3.0,True
+RAG-Forecaster (Static Conformal),2614,Mirai,38,50,41,9.0,True
+RAG-Forecaster (Static Conformal),2615,DoS,40,47,45,2.0,True
+RAG-Forecaster (Static Conformal),2616,Web,28,32,-1,,False
+RAG-Forecaster (Static Conformal),2618,Mirai,30,37,33,4.0,True
+RAG-Forecaster (Static Conformal),2619,Web,24,32,28,4.0,True
+RAG-Forecaster (Static Conformal),2622,DDoS,21,26,25,1.0,True
+RAG-Forecaster (Static Conformal),2623,DDoS,29,35,34,1.0,True
+RAG-Forecaster (Static Conformal),2624,Mirai,24,30,28,2.0,True
+RAG-Forecaster (Static Conformal),2625,Web,21,27,24,3.0,True
+RAG-Forecaster (Static Conformal),2626,Mirai,30,39,31,8.0,True
+RAG-Forecaster (Static Conformal),2627,BruteForce,37,46,43,3.0,True
+RAG-Forecaster (Static Conformal),2628,Mirai,21,32,28,4.0,True
+RAG-Forecaster (Static Conformal),2630,Web,32,41,34,7.0,True
+RAG-Forecaster (Static Conformal),2631,Spoofing,24,30,26,4.0,True
+RAG-Forecaster (Static Conformal),2632,Mirai,28,35,31,4.0,True
+RAG-Forecaster (Static Conformal),2633,Web,33,44,39,5.0,True
+RAG-Forecaster (Static Conformal),2634,BruteForce,28,38,35,3.0,True
+RAG-Forecaster (Static Conformal),2635,DoS,31,41,39,2.0,True
+RAG-Forecaster (Static Conformal),2636,Web,27,38,31,7.0,True
+RAG-Forecaster (Static Conformal),2638,Mirai,21,32,31,1.0,True
+RAG-Forecaster (Static Conformal),2639,Spoofing,27,38,30,8.0,True
+RAG-Forecaster (Static Conformal),2640,DoS,31,39,34,5.0,True
+RAG-Forecaster (Static Conformal),2641,DDoS,36,43,38,5.0,True
+RAG-Forecaster (Static Conformal),2642,BruteForce,23,28,25,3.0,True
+RAG-Forecaster (Static Conformal),2643,Mirai,27,31,30,1.0,True
+RAG-Forecaster (Static Conformal),2644,Web,21,31,22,9.0,True
+RAG-Forecaster (Static Conformal),2645,DoS,30,38,36,2.0,True
+RAG-Forecaster (Static Conformal),2646,DDoS,33,40,36,4.0,True
+RAG-Forecaster (Static Conformal),2648,Spoofing,32,36,35,1.0,True
+RAG-Forecaster (Static Conformal),2649,Mirai,35,41,38,3.0,True
+RAG-Forecaster (Static Conformal),2651,Mirai,37,46,40,6.0,True
+RAG-Forecaster (Static Conformal),2652,DoS,35,47,40,7.0,True
+RAG-Forecaster (Static Conformal),2653,DDoS,40,46,44,2.0,True
+RAG-Forecaster (Static Conformal),2654,DoS,38,48,39,9.0,True
+RAG-Forecaster (Static Conformal),2655,Web,27,37,30,7.0,True
+RAG-Forecaster (Static Conformal),2657,Spoofing,26,36,32,4.0,True
+RAG-Forecaster (Static Conformal),2658,DoS,40,46,43,3.0,True
+RAG-Forecaster (Static Conformal),2659,Mirai,32,43,35,8.0,True
+RAG-Forecaster (Static Conformal),2660,Web,36,42,37,5.0,True
+RAG-Forecaster (Static Conformal),2662,Spoofing,30,39,31,8.0,True
+RAG-Forecaster (Static Conformal),2666,BruteForce,25,29,27,2.0,True
+RAG-Forecaster (Static Conformal),2668,Web,27,39,29,10.0,True
+RAG-Forecaster (Static Conformal),2669,Mirai,22,27,24,3.0,True
+RAG-Forecaster (Static Conformal),2671,Web,27,38,30,8.0,True
+RAG-Forecaster (Static Conformal),2673,Spoofing,37,42,38,4.0,True
+RAG-Forecaster (Static Conformal),2674,Mirai,26,32,31,1.0,True
+RAG-Forecaster (Static Conformal),2676,DDoS,27,36,28,8.0,True
+RAG-Forecaster (Static Conformal),2677,Spoofing,24,29,26,3.0,True
+RAG-Forecaster (Static Conformal),2679,Mirai,25,32,28,4.0,True
+RAG-Forecaster (Static Conformal),2680,DoS,34,44,37,7.0,True
+RAG-Forecaster (Static Conformal),2683,Spoofing,28,33,-1,,False
+RAG-Forecaster (Static Conformal),2684,Mirai,35,44,39,5.0,True
+RAG-Forecaster (Static Conformal),2686,Mirai,35,43,38,5.0,True
+RAG-Forecaster (Static Conformal),2687,BruteForce,30,40,34,6.0,True
+RAG-Forecaster (Static Conformal),2691,BruteForce,23,32,26,6.0,True
+RAG-Forecaster (Static Conformal),2694,DDoS,25,34,26,8.0,True
+RAG-Forecaster (Static Conformal),2695,Spoofing,24,36,27,9.0,True
+RAG-Forecaster (Static Conformal),2696,Mirai,25,32,27,5.0,True
+RAG-Forecaster (Static Conformal),2699,Web,32,38,36,2.0,True
+RAG-Forecaster (Static Conformal),2700,DoS,20,25,23,2.0,True
+RAG-Forecaster (Static Conformal),2701,Spoofing,29,40,34,6.0,True
+RAG-Forecaster (Static Conformal),2702,DoS,33,38,35,3.0,True
+RAG-Forecaster (Static Conformal),2703,Mirai,37,45,38,7.0,True
+RAG-Forecaster (Static Conformal),2704,Mirai,30,39,35,4.0,True
+RAG-Forecaster (Static Conformal),2706,DDoS,35,46,42,4.0,True
+RAG-Forecaster (Static Conformal),2707,BruteForce,32,36,34,2.0,True
+RAG-Forecaster (Static Conformal),2708,Web,24,32,28,4.0,True
+RAG-Forecaster (Static Conformal),2709,DDoS,27,33,30,3.0,True
+RAG-Forecaster (Static Conformal),2710,Mirai,34,43,39,4.0,True
+RAG-Forecaster (Static Conformal),2711,BruteForce,29,36,32,4.0,True
+RAG-Forecaster (Static Conformal),2712,Spoofing,28,39,35,4.0,True
+RAG-Forecaster (Static Conformal),2713,Web,31,40,32,8.0,True
+RAG-Forecaster (Static Conformal),2716,DDoS,37,43,39,4.0,True
+RAG-Forecaster (Static Conformal),2717,Spoofing,24,34,27,7.0,True
+RAG-Forecaster (Static Conformal),2718,Spoofing,37,49,41,8.0,True
+RAG-Forecaster (Static Conformal),2719,Mirai,28,40,35,5.0,True
+RAG-Forecaster (Static Conformal),2720,Mirai,29,33,-1,,False
+RAG-Forecaster (Static Conformal),2721,DDoS,20,31,28,3.0,True
+RAG-Forecaster (Static Conformal),2722,Spoofing,25,33,29,4.0,True
+RAG-Forecaster (Static Conformal),2724,Spoofing,22,34,26,8.0,True
+RAG-Forecaster (Static Conformal),2725,Mirai,36,48,43,5.0,True
+RAG-Forecaster (Static Conformal),2726,DDoS,39,49,43,6.0,True
+RAG-Forecaster (Static Conformal),2727,DDoS,21,27,25,2.0,True
+RAG-Forecaster (Static Conformal),2728,BruteForce,31,37,34,3.0,True
+RAG-Forecaster (Static Conformal),2729,Spoofing,37,49,39,10.0,True
+RAG-Forecaster (Static Conformal),2730,Spoofing,39,43,41,2.0,True
+RAG-Forecaster (Static Conformal),2731,Spoofing,38,42,40,2.0,True
+RAG-Forecaster (Static Conformal),2732,Web,22,33,28,5.0,True
+RAG-Forecaster (Static Conformal),2733,Mirai,36,41,38,3.0,True
+RAG-Forecaster (Static Conformal),2734,DoS,22,31,23,8.0,True
+RAG-Forecaster (Static Conformal),2737,BruteForce,23,27,-1,,False
+RAG-Forecaster (Static Conformal),2738,Mirai,23,29,25,4.0,True
+RAG-Forecaster (Static Conformal),2740,DDoS,26,37,33,4.0,True
+RAG-Forecaster (Static Conformal),2743,Web,29,33,30,3.0,True
+RAG-Forecaster (Static Conformal),2745,DDoS,30,35,-1,,False
+RAG-Forecaster (Static Conformal),2746,Spoofing,38,48,45,3.0,True
+RAG-Forecaster (Static Conformal),2747,DDoS,22,34,23,11.0,True
+RAG-Forecaster (Static Conformal),2748,Spoofing,28,33,30,3.0,True
+RAG-Forecaster (Static Conformal),2749,Mirai,20,32,25,7.0,True
+RAG-Forecaster (Static Conformal),2750,BruteForce,22,34,26,8.0,True
+RAG-Forecaster (Static Conformal),2751,DoS,33,38,36,2.0,True
+RAG-Forecaster (Static Conformal),2752,Mirai,22,28,24,4.0,True
+RAG-Forecaster (Static Conformal),2753,DoS,27,33,29,4.0,True
+RAG-Forecaster (Static Conformal),2755,DDoS,22,31,25,6.0,True
+RAG-Forecaster (Static Conformal),2757,Mirai,22,29,27,2.0,True
+RAG-Forecaster (Static Conformal),2758,DDoS,23,34,29,5.0,True
+RAG-Forecaster (Static Conformal),2759,Spoofing,21,30,25,5.0,True
+RAG-Forecaster (Static Conformal),2760,Mirai,22,30,23,7.0,True
+RAG-Forecaster (Static Conformal),2762,Web,39,46,41,5.0,True
+RAG-Forecaster (Static Conformal),2763,DDoS,28,39,33,6.0,True
+RAG-Forecaster (Static Conformal),2765,DoS,40,48,41,7.0,True
+RAG-Forecaster (Static Conformal),2766,DDoS,25,36,26,10.0,True
+RAG-Forecaster (Static Conformal),2767,Web,23,31,27,4.0,True
+RAG-Forecaster (Static Conformal),2769,BruteForce,37,47,41,6.0,True
+RAG-Forecaster (Static Conformal),2770,Mirai,39,47,43,4.0,True
+RAG-Forecaster (Static Conformal),2773,Web,28,34,30,4.0,True
+RAG-Forecaster (Static Conformal),2775,Mirai,40,52,45,7.0,True
+RAG-Forecaster (Static Conformal),2777,Web,32,38,35,3.0,True
+RAG-Forecaster (Static Conformal),2779,BruteForce,25,29,28,1.0,True
+RAG-Forecaster (Static Conformal),2780,Mirai,25,35,27,8.0,True
+RAG-Forecaster (Static Conformal),2781,Mirai,38,48,38,10.0,True
+RAG-Forecaster (Static Conformal),2782,DDoS,20,26,25,1.0,True
+RAG-Forecaster (Static Conformal),2783,DoS,30,34,33,1.0,True
+RAG-Forecaster (Static Conformal),2784,Spoofing,34,41,38,3.0,True
+RAG-Forecaster (Static Conformal),2785,Mirai,32,41,34,7.0,True
+RAG-Forecaster (Static Conformal),2786,DDoS,27,34,28,6.0,True
+RAG-Forecaster (Static Conformal),2788,DoS,20,27,22,5.0,True
+RAG-Forecaster (Static Conformal),2790,DDoS,28,34,30,4.0,True
+RAG-Forecaster (Static Conformal),2791,Mirai,25,30,27,3.0,True
+RAG-Forecaster (Static Conformal),2792,DoS,32,37,36,1.0,True
+RAG-Forecaster (Static Conformal),2793,Spoofing,39,45,-1,,False
+RAG-Forecaster (Static Conformal),2794,Web,38,48,42,6.0,True
+RAG-Forecaster (Static Conformal),2795,DoS,23,31,30,1.0,True
+RAG-Forecaster (Static Conformal),2796,Web,33,38,37,1.0,True
+RAG-Forecaster (Static Conformal),2798,BruteForce,34,39,37,2.0,True
+RAG-Forecaster (Static Conformal),2801,BruteForce,28,37,32,5.0,True
+RAG-Forecaster (Static Conformal),2802,Spoofing,32,37,35,2.0,True
+RAG-Forecaster (Static Conformal),2803,Mirai,26,32,29,3.0,True
+RAG-Forecaster (Static Conformal),2806,Web,25,36,31,5.0,True
+RAG-Forecaster (Static Conformal),2807,Spoofing,33,44,38,6.0,True
+RAG-Forecaster (Static Conformal),2808,DoS,23,34,27,7.0,True
+RAG-Forecaster (Static Conformal),2809,Spoofing,36,42,39,3.0,True
+RAG-Forecaster (Static Conformal),2813,Spoofing,40,50,40,10.0,True
+RAG-Forecaster (Static Conformal),2814,Spoofing,25,29,28,1.0,True
+RAG-Forecaster (Static Conformal),2815,Mirai,29,36,34,2.0,True
+RAG-Forecaster (Static Conformal),2817,DoS,21,30,22,8.0,True
+RAG-Forecaster (Static Conformal),2819,Web,27,36,27,9.0,True
+RAG-Forecaster (Static Conformal),2820,Spoofing,32,43,38,5.0,True
+RAG-Forecaster (Static Conformal),2821,DoS,30,40,31,9.0,True
+RAG-Forecaster (Static Conformal),2822,DDoS,24,36,26,10.0,True
+RAG-Forecaster (Static Conformal),2824,Mirai,33,43,38,5.0,True
+RAG-Forecaster (Static Conformal),2826,Mirai,40,50,45,5.0,True
+RAG-Forecaster (Static Conformal),2827,DDoS,35,43,38,5.0,True
+RAG-Forecaster (Static Conformal),2828,DoS,28,33,32,1.0,True
+RAG-Forecaster (Static Conformal),2829,BruteForce,36,48,40,8.0,True
+RAG-Forecaster (Static Conformal),2830,Web,32,43,38,5.0,True
+RAG-Forecaster (Static Conformal),2831,DoS,24,36,28,8.0,True
+RAG-Forecaster (Static Conformal),2832,DoS,35,40,38,2.0,True
+RAG-Forecaster (Static Conformal),2834,DoS,38,48,40,8.0,True
+RAG-Forecaster (Static Conformal),2835,Web,36,48,39,9.0,True
+RAG-Forecaster (Static Conformal),2836,Spoofing,35,47,38,9.0,True
+RAG-Forecaster (Static Conformal),2837,Mirai,23,27,26,1.0,True
+RAG-Forecaster (Static Conformal),2838,Mirai,23,27,-1,,False
+RAG-Forecaster (Static Conformal),2839,DDoS,24,33,27,6.0,True
+RAG-Forecaster (Static Conformal),2841,Spoofing,21,31,25,6.0,True
+RAG-Forecaster (Static Conformal),2842,BruteForce,27,31,29,2.0,True
+RAG-Forecaster (Static Conformal),2843,BruteForce,34,43,36,7.0,True
+RAG-Forecaster (Static Conformal),2844,BruteForce,24,34,26,8.0,True
+RAG-Forecaster (Static Conformal),2846,DDoS,33,37,-1,,False
+RAG-Forecaster (Static Conformal),2847,BruteForce,30,37,31,6.0,True
+RAG-Forecaster (Static Conformal),2848,DoS,36,45,37,8.0,True
+RAG-Forecaster (Static Conformal),2850,Web,36,43,40,3.0,True
+RAG-Forecaster (Static Conformal),2851,DDoS,32,39,33,6.0,True
+RAG-Forecaster (Static Conformal),2853,DoS,32,42,33,9.0,True
+RAG-Forecaster (Static Conformal),2858,Spoofing,39,51,40,11.0,True
+RAG-Forecaster (Static Conformal),2859,BruteForce,30,38,34,4.0,True
+RAG-Forecaster (Static Conformal),2862,BruteForce,30,34,-1,,False
+RAG-Forecaster (Static Conformal),2863,Spoofing,21,27,23,4.0,True
+RAG-Forecaster (Static Conformal),2864,DoS,40,48,44,4.0,True
+RAG-Forecaster (Static Conformal),2865,DoS,39,50,40,10.0,True
+RAG-Forecaster (Static Conformal),2867,BruteForce,27,31,30,1.0,True
+RAG-Forecaster (Static Conformal),2868,Mirai,40,52,43,9.0,True
+RAG-Forecaster (Static Conformal),2869,Mirai,38,49,43,6.0,True
+RAG-Forecaster (Static Conformal),2870,Mirai,35,41,-1,,False
+RAG-Forecaster (Static Conformal),2872,BruteForce,26,37,29,8.0,True
+RAG-Forecaster (Static Conformal),2873,Spoofing,24,36,31,5.0,True
+RAG-Forecaster (Static Conformal),2874,Spoofing,21,33,25,8.0,True
+RAG-Forecaster (Static Conformal),2875,Spoofing,26,32,31,1.0,True
+RAG-Forecaster (Static Conformal),2876,Spoofing,38,50,41,9.0,True
+RAG-Forecaster (Static Conformal),2877,DoS,32,38,34,4.0,True
+RAG-Forecaster (Static Conformal),2878,Web,30,36,32,4.0,True
+RAG-Forecaster (Static Conformal),2879,Web,35,47,39,8.0,True
+RAG-Forecaster (Static Conformal),2881,Mirai,36,45,39,6.0,True
+RAG-Forecaster (Static Conformal),2882,Web,37,46,37,9.0,True
+RAG-Forecaster (Static Conformal),2883,BruteForce,31,43,32,11.0,True
+RAG-Forecaster (Static Conformal),2884,Spoofing,28,40,29,11.0,True
+RAG-Forecaster (Static Conformal),2885,DoS,38,48,41,7.0,True
+RAG-Forecaster (Static Conformal),2887,Mirai,40,47,44,3.0,True
+RAG-Forecaster (Static Conformal),2888,Mirai,26,38,28,10.0,True
+RAG-Forecaster (Static Conformal),2891,Spoofing,27,34,31,3.0,True
+RAG-Forecaster (Static Conformal),2892,Web,29,37,33,4.0,True
+RAG-Forecaster (Static Conformal),2893,Web,27,35,29,6.0,True
+RAG-Forecaster (Static Conformal),2896,BruteForce,33,37,35,2.0,True
+RAG-Forecaster (Static Conformal),2898,Mirai,23,31,24,7.0,True
+RAG-Forecaster (Static Conformal),2900,Web,23,35,26,9.0,True
+RAG-Forecaster (Static Conformal),2901,Spoofing,23,27,26,1.0,True
+RAG-Forecaster (Static Conformal),2902,BruteForce,21,25,23,2.0,True
+RAG-Forecaster (Static Conformal),2903,DoS,30,42,33,9.0,True
+RAG-Forecaster (Static Conformal),2904,Web,35,44,43,1.0,True
+RAG-Forecaster (Static Conformal),2905,DoS,36,44,38,6.0,True
+RAG-Forecaster (Static Conformal),2906,Spoofing,38,43,40,3.0,True
+RAG-Forecaster (Static Conformal),2907,DoS,26,38,31,7.0,True
+RAG-Forecaster (Static Conformal),2908,DoS,24,35,32,3.0,True
+RAG-Forecaster (Static Conformal),2909,DDoS,31,40,36,4.0,True
+RAG-Forecaster (Static Conformal),2910,Spoofing,25,32,-1,,False
+RAG-Forecaster (Static Conformal),2911,Mirai,26,36,28,8.0,True
+RAG-Forecaster (Static Conformal),2913,BruteForce,31,39,37,2.0,True
+RAG-Forecaster (Static Conformal),2915,Mirai,20,27,22,5.0,True
+RAG-Forecaster (Static Conformal),2916,DoS,37,49,43,6.0,True
+RAG-Forecaster (Static Conformal),2917,DoS,31,42,34,8.0,True
+RAG-Forecaster (Static Conformal),2919,Mirai,29,37,32,5.0,True
+RAG-Forecaster (Static Conformal),2921,Web,36,45,41,4.0,True
+RAG-Forecaster (Static Conformal),2922,Mirai,26,36,29,7.0,True
+RAG-Forecaster (Static Conformal),2923,BruteForce,34,46,38,8.0,True
+RAG-Forecaster (Static Conformal),2924,BruteForce,22,29,24,5.0,True
+RAG-Forecaster (Static Conformal),2925,Spoofing,20,25,22,3.0,True
+RAG-Forecaster (Static Conformal),2926,BruteForce,21,28,22,6.0,True
+RAG-Forecaster (Static Conformal),2928,Mirai,22,31,27,4.0,True
+RAG-Forecaster (Static Conformal),2932,BruteForce,25,35,29,6.0,True
+RAG-Forecaster (Static Conformal),2934,DDoS,26,37,27,10.0,True
+RAG-Forecaster (Static Conformal),2935,Web,31,35,33,2.0,True
+RAG-Forecaster (Static Conformal),2936,DoS,25,32,30,2.0,True
+RAG-Forecaster (Static Conformal),2937,BruteForce,36,43,39,4.0,True
+RAG-Forecaster (Static Conformal),2941,Web,20,32,21,11.0,True
+RAG-Forecaster (Static Conformal),2944,DoS,23,29,28,1.0,True
+RAG-Forecaster (Static Conformal),2945,Spoofing,35,44,38,6.0,True
+RAG-Forecaster (Static Conformal),2948,Web,21,30,23,7.0,True
+RAG-Forecaster (Static Conformal),2951,BruteForce,28,35,34,1.0,True
+RAG-Forecaster (Static Conformal),2956,Spoofing,20,24,21,3.0,True
+RAG-Forecaster (Static Conformal),2957,Mirai,35,47,40,7.0,True
+RAG-Forecaster (Static Conformal),2958,Mirai,27,32,29,3.0,True
+RAG-Forecaster (Static Conformal),2959,Spoofing,37,43,42,1.0,True
+RAG-Forecaster (Static Conformal),2961,Mirai,30,34,-1,,False
+RAG-Forecaster (Static Conformal),2962,DoS,32,42,34,8.0,True
+RAG-Forecaster (Static Conformal),2963,DoS,39,49,45,4.0,True
+RAG-Forecaster (Static Conformal),2964,Spoofing,24,28,-1,,False
+RAG-Forecaster (Static Conformal),2965,DDoS,28,40,30,10.0,True
+RAG-Forecaster (Static Conformal),2966,Spoofing,30,38,35,3.0,True
+RAG-Forecaster (Static Conformal),2968,Spoofing,21,32,26,6.0,True
+RAG-Forecaster (Static Conformal),2969,DoS,31,37,35,2.0,True
+RAG-Forecaster (Static Conformal),2972,Web,24,29,26,3.0,True
+RAG-Forecaster (Static Conformal),2974,DoS,27,38,33,5.0,True
+RAG-Forecaster (Static Conformal),2975,Spoofing,22,30,26,4.0,True
+RAG-Forecaster (Static Conformal),2976,DoS,23,29,27,2.0,True
+RAG-Forecaster (Static Conformal),2977,DDoS,22,32,26,6.0,True
+RAG-Forecaster (Static Conformal),2978,DDoS,28,37,33,4.0,True
+RAG-Forecaster (Static Conformal),2979,DDoS,31,40,34,6.0,True
+RAG-Forecaster (Static Conformal),2980,Mirai,20,26,21,5.0,True
+RAG-Forecaster (Static Conformal),2981,DDoS,21,26,24,2.0,True
+RAG-Forecaster (Static Conformal),2982,DDoS,26,32,-1,,False
+RAG-Forecaster (Static Conformal),2984,Web,29,33,31,2.0,True
+RAG-Forecaster (Static Conformal),2986,Spoofing,29,39,35,4.0,True
+RAG-Forecaster (Static Conformal),2987,DDoS,40,49,43,6.0,True
+RAG-Forecaster (Static Conformal),2990,DDoS,34,45,38,7.0,True
+RAG-Forecaster (Static Conformal),2991,Spoofing,37,44,-1,,False
+RAG-Forecaster (Static Conformal),2993,Spoofing,24,35,31,4.0,True
+RAG-Forecaster (Static Conformal),2994,BruteForce,34,45,39,6.0,True
+RAG-Forecaster (Static Conformal),2995,Spoofing,32,42,36,6.0,True
+RAG-Forecaster (Static Conformal),2996,Web,39,43,42,1.0,True
+RAG-Forecaster (Static Conformal),2997,DoS,25,36,31,5.0,True
+RAG-Forecaster (Static Conformal),2998,BruteForce,26,38,28,10.0,True
+RAG-Forecaster (Static Conformal),2999,Web,22,29,27,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2551,DoS,27,31,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2552,DoS,33,44,41,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2553,DoS,30,40,32,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2554,DoS,28,38,34,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2555,Web,23,31,29,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2556,BruteForce,22,28,27,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2559,Web,21,31,22,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2561,DoS,34,41,39,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2562,Web,26,37,31,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2563,DoS,28,34,33,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2565,Web,39,46,44,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2566,BruteForce,36,43,41,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2568,BruteForce,30,35,32,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2569,DoS,37,44,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2570,BruteForce,39,45,41,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2571,Mirai,25,29,27,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2572,DDoS,29,40,31,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2573,Mirai,34,38,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2574,BruteForce,28,33,32,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2576,DoS,23,29,27,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2577,Spoofing,39,50,41,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2578,Mirai,25,31,28,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2579,Web,36,42,39,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2580,DoS,27,34,33,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2582,BruteForce,39,49,40,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2583,DoS,40,45,40,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2584,DoS,38,44,42,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2585,DDoS,20,31,23,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2586,Spoofing,36,45,38,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2587,BruteForce,29,37,33,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2588,DDoS,27,35,33,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2589,DDoS,20,24,21,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2590,DoS,28,36,32,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2591,Mirai,21,33,24,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2594,DoS,26,38,33,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2595,BruteForce,24,29,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2596,DoS,38,49,41,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2597,Spoofing,25,33,31,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2598,DDoS,22,28,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2599,Mirai,32,38,36,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2600,BruteForce,25,31,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2601,Web,22,31,27,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2602,DoS,36,46,44,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2603,DoS,26,32,31,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2604,BruteForce,32,37,34,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2605,DoS,34,41,39,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2606,DDoS,35,43,37,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2607,Web,34,44,37,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2609,Mirai,34,46,37,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2610,Mirai,31,41,39,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2612,DoS,30,42,32,10.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2613,BruteForce,26,32,29,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2614,Mirai,38,50,41,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2615,DoS,40,47,46,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2616,Web,28,32,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2618,Mirai,30,37,34,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2619,Web,24,32,26,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2622,DDoS,21,26,24,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2623,DDoS,29,35,32,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2624,Mirai,24,30,28,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2625,Web,21,27,24,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2626,Mirai,30,39,31,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2627,BruteForce,37,46,44,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2628,Mirai,21,32,27,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2630,Web,32,41,32,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2631,Spoofing,24,30,26,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2632,Mirai,28,35,31,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2633,Web,33,44,35,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2634,BruteForce,28,38,36,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2635,DoS,31,41,39,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2636,Web,27,38,32,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2638,Mirai,21,32,26,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2639,Spoofing,27,38,29,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2640,DoS,31,39,35,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2641,DDoS,36,43,39,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2642,BruteForce,23,28,26,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2643,Mirai,27,31,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2644,Web,21,31,23,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2645,DoS,30,38,37,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2646,DDoS,33,40,36,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2648,Spoofing,32,36,34,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2649,Mirai,35,41,37,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2651,Mirai,37,46,41,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2652,DoS,35,47,37,10.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2653,DDoS,40,46,45,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2654,DoS,38,48,38,10.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2655,Web,27,37,29,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2657,Spoofing,26,36,33,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2658,DoS,40,46,44,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2659,Mirai,32,43,38,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2660,Web,36,42,37,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2662,Spoofing,30,39,37,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2666,BruteForce,25,29,25,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2668,Web,27,39,30,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2669,Mirai,22,27,25,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2671,Web,27,38,32,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2673,Spoofing,37,42,41,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2674,Mirai,26,32,30,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2676,DDoS,27,36,28,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2677,Spoofing,24,29,26,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2679,Mirai,25,32,27,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2680,DoS,34,44,37,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2683,Spoofing,28,33,31,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2684,Mirai,35,44,38,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2686,Mirai,35,43,38,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2687,BruteForce,30,40,34,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2691,BruteForce,23,32,29,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2694,DDoS,25,34,27,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2695,Spoofing,24,36,26,10.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2696,Mirai,25,32,27,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2699,Web,32,38,35,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2700,DoS,20,25,22,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2701,Spoofing,29,40,33,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2702,DoS,33,38,37,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2703,Mirai,37,45,38,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2704,Mirai,30,39,37,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2706,DDoS,35,46,40,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2707,BruteForce,32,36,34,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2708,Web,24,32,25,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2709,DDoS,27,33,28,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2710,Mirai,34,43,39,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2711,BruteForce,29,36,32,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2712,Spoofing,28,39,30,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2713,Web,31,40,32,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2716,DDoS,37,43,39,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2717,Spoofing,24,34,28,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2718,Spoofing,37,49,42,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2719,Mirai,28,40,36,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2720,Mirai,29,33,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2721,DDoS,20,31,26,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2722,Spoofing,25,33,29,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2724,Spoofing,22,34,27,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2725,Mirai,36,48,43,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2726,DDoS,39,49,44,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2727,DDoS,21,27,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2728,BruteForce,31,37,34,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2729,Spoofing,37,49,39,10.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2730,Spoofing,39,43,42,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2731,Spoofing,38,42,41,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2732,Web,22,33,24,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2733,Mirai,36,41,40,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2734,DoS,22,31,23,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2737,BruteForce,23,27,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2738,Mirai,23,29,25,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2740,DDoS,26,37,33,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2743,Web,29,33,30,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2745,DDoS,30,35,31,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2746,Spoofing,38,48,45,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2747,DDoS,22,34,23,11.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2748,Spoofing,28,33,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2749,Mirai,20,32,26,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2750,BruteForce,22,34,27,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2751,DoS,33,38,36,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2752,Mirai,22,28,25,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2753,DoS,27,33,29,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2755,DDoS,22,31,26,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2757,Mirai,22,29,26,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2758,DDoS,23,34,28,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2759,Spoofing,21,30,25,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2760,Mirai,22,30,28,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2762,Web,39,46,42,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2763,DDoS,28,39,34,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2765,DoS,40,48,41,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2766,DDoS,25,36,31,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2767,Web,23,31,27,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2769,BruteForce,37,47,42,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2770,Mirai,39,47,44,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2773,Web,28,34,30,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2775,Mirai,40,52,45,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2777,Web,32,38,35,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2779,BruteForce,25,29,28,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2780,Mirai,25,35,28,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2781,Mirai,38,48,42,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2782,DDoS,20,26,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2783,DoS,30,34,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2784,Spoofing,34,41,37,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2785,Mirai,32,41,38,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2786,DDoS,27,34,29,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2788,DoS,20,27,22,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2790,DDoS,28,34,31,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2791,Mirai,25,30,29,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2792,DoS,32,37,35,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2793,Spoofing,39,45,43,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2794,Web,38,48,39,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2795,DoS,23,31,29,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2796,Web,33,38,37,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2798,BruteForce,34,39,36,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2801,BruteForce,28,37,30,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2802,Spoofing,32,37,35,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2803,Mirai,26,32,30,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2806,Web,25,36,25,11.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2807,Spoofing,33,44,38,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2808,DoS,23,34,25,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2809,Spoofing,36,42,38,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2813,Spoofing,40,50,46,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2814,Spoofing,25,29,28,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2815,Mirai,29,36,33,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2817,DoS,21,30,21,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2819,Web,27,36,28,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2820,Spoofing,32,43,37,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2821,DoS,30,40,32,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2822,DDoS,24,36,31,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2824,Mirai,33,43,38,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2826,Mirai,40,50,45,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2827,DDoS,35,43,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2828,DoS,28,33,32,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2829,BruteForce,36,48,40,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2830,Web,32,43,38,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2831,DoS,24,36,29,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2832,DoS,35,40,39,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2834,DoS,38,48,40,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2835,Web,36,48,39,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2836,Spoofing,35,47,40,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2837,Mirai,23,27,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2838,Mirai,23,27,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2839,DDoS,24,33,28,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2841,Spoofing,21,31,27,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2842,BruteForce,27,31,30,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2843,BruteForce,34,43,36,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2844,BruteForce,24,34,26,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2846,DDoS,33,37,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2847,BruteForce,30,37,31,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2848,DoS,36,45,41,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2850,Web,36,43,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2851,DDoS,32,39,36,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2853,DoS,32,42,37,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2858,Spoofing,39,51,41,10.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2859,BruteForce,30,38,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2862,BruteForce,30,34,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2863,Spoofing,21,27,23,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2864,DoS,40,48,44,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2865,DoS,39,50,40,10.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2867,BruteForce,27,31,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2868,Mirai,40,52,44,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2869,Mirai,38,49,43,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2870,Mirai,35,41,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2872,BruteForce,26,37,31,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2873,Spoofing,24,36,33,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2874,Spoofing,21,33,28,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2875,Spoofing,26,32,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2876,Spoofing,38,50,44,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2877,DoS,32,38,33,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2878,Web,30,36,33,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2879,Web,35,47,42,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2881,Mirai,36,45,40,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2882,Web,37,46,40,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2883,BruteForce,31,43,33,10.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2884,Spoofing,28,40,32,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2885,DoS,38,48,43,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2887,Mirai,40,47,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2888,Mirai,26,38,33,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2891,Spoofing,27,34,32,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2892,Web,29,37,34,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2893,Web,27,35,29,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2896,BruteForce,33,37,35,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2898,Mirai,23,31,23,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2900,Web,23,35,26,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2901,Spoofing,23,27,26,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2902,BruteForce,21,25,23,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2903,DoS,30,42,34,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2904,Web,35,44,42,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2905,DoS,36,44,39,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2906,Spoofing,38,43,41,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2907,DoS,26,38,33,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2908,DoS,24,35,32,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2909,DDoS,31,40,35,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2910,Spoofing,25,32,31,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2911,Mirai,26,36,27,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2913,BruteForce,31,39,32,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2915,Mirai,20,27,23,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2916,DoS,37,49,45,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2917,DoS,31,42,38,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2919,Mirai,29,37,34,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2921,Web,36,45,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2922,Mirai,26,36,32,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2923,BruteForce,34,46,41,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2924,BruteForce,22,29,26,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2925,Spoofing,20,25,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2926,BruteForce,21,28,26,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2928,Mirai,22,31,27,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2932,BruteForce,25,35,28,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2934,DDoS,26,37,27,10.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2935,Web,31,35,34,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2936,DoS,25,32,31,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2937,BruteForce,36,43,41,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2941,Web,20,32,20,12.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2944,DoS,23,29,28,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2945,Spoofing,35,44,38,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2948,Web,21,30,22,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2951,BruteForce,28,35,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2956,Spoofing,20,24,23,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2957,Mirai,35,47,39,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2958,Mirai,27,32,29,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2959,Spoofing,37,43,40,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2961,Mirai,30,34,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2962,DoS,32,42,34,8.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2963,DoS,39,49,44,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2964,Spoofing,24,28,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2965,DDoS,28,40,30,10.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2966,Spoofing,30,38,37,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2968,Spoofing,21,32,26,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2969,DoS,31,37,35,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2972,Web,24,29,26,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2974,DoS,27,38,29,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2975,Spoofing,22,30,27,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2976,DoS,23,29,27,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2977,DDoS,22,32,27,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2978,DDoS,28,37,30,7.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2979,DDoS,31,40,37,3.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2980,Mirai,20,26,22,4.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2981,DDoS,21,26,25,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2982,DDoS,26,32,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2984,Web,29,33,31,2.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2986,Spoofing,29,39,30,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2987,DDoS,40,49,43,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2990,DDoS,34,45,35,10.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2991,Spoofing,37,44,-1,,False
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2993,Spoofing,24,35,29,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2994,BruteForce,34,45,36,9.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2995,Spoofing,32,42,36,6.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2996,Web,39,43,42,1.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2997,DoS,25,36,31,5.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2998,BruteForce,26,38,27,11.0,True
+"RAG-Hybrid (Boosting + Retrieved Evidence, Adaptive Conformal)",2999,Web,22,29,-1,,False
+XGBoost,2551,DoS,27,31,-1,,False
+XGBoost,2552,DoS,33,44,40,4.0,True
+XGBoost,2553,DoS,30,40,32,8.0,True
+XGBoost,2554,DoS,28,38,32,6.0,True
+XGBoost,2555,Web,23,31,26,5.0,True
+XGBoost,2556,BruteForce,22,28,-1,,False
+XGBoost,2559,Web,21,31,22,9.0,True
+XGBoost,2561,DoS,34,41,36,5.0,True
+XGBoost,2562,Web,26,37,30,7.0,True
+XGBoost,2563,DoS,28,34,31,3.0,True
+XGBoost,2565,Web,39,46,43,3.0,True
+XGBoost,2566,BruteForce,36,43,40,3.0,True
+XGBoost,2568,BruteForce,30,35,32,3.0,True
+XGBoost,2569,DoS,37,44,-1,,False
+XGBoost,2570,BruteForce,39,45,41,4.0,True
+XGBoost,2571,Mirai,25,29,27,2.0,True
+XGBoost,2572,DDoS,29,40,32,8.0,True
+XGBoost,2573,Mirai,34,38,-1,,False
+XGBoost,2574,BruteForce,28,33,32,1.0,True
+XGBoost,2576,DoS,23,29,28,1.0,True
+XGBoost,2577,Spoofing,39,50,42,8.0,True
+XGBoost,2578,Mirai,25,31,28,3.0,True
+XGBoost,2579,Web,36,42,39,3.0,True
+XGBoost,2580,DoS,27,34,33,1.0,True
+XGBoost,2582,BruteForce,39,49,41,8.0,True
+XGBoost,2583,DoS,40,45,41,4.0,True
+XGBoost,2584,DoS,38,44,43,1.0,True
+XGBoost,2585,DDoS,20,31,23,8.0,True
+XGBoost,2586,Spoofing,36,45,40,5.0,True
+XGBoost,2587,BruteForce,29,37,36,1.0,True
+XGBoost,2588,DDoS,27,35,30,5.0,True
+XGBoost,2589,DDoS,20,24,23,1.0,True
+XGBoost,2590,DoS,28,36,33,3.0,True
+XGBoost,2591,Mirai,21,33,24,9.0,True
+XGBoost,2594,DoS,26,38,26,12.0,True
+XGBoost,2595,BruteForce,24,29,28,1.0,True
+XGBoost,2596,DoS,38,49,41,8.0,True
+XGBoost,2597,Spoofing,25,33,30,3.0,True
+XGBoost,2598,DDoS,22,28,-1,,False
+XGBoost,2599,Mirai,32,38,35,3.0,True
+XGBoost,2600,BruteForce,25,31,29,2.0,True
+XGBoost,2601,Web,22,31,27,4.0,True
+XGBoost,2602,DoS,36,46,41,5.0,True
+XGBoost,2603,DoS,26,32,30,2.0,True
+XGBoost,2604,BruteForce,32,37,35,2.0,True
+XGBoost,2605,DoS,34,41,39,2.0,True
+XGBoost,2606,DDoS,35,43,39,4.0,True
+XGBoost,2607,Web,34,44,37,7.0,True
+XGBoost,2609,Mirai,34,46,38,8.0,True
+XGBoost,2610,Mirai,31,41,38,3.0,True
+XGBoost,2612,DoS,30,42,35,7.0,True
+XGBoost,2613,BruteForce,26,32,28,4.0,True
+XGBoost,2614,Mirai,38,50,40,10.0,True
+XGBoost,2615,DoS,40,47,44,3.0,True
+XGBoost,2616,Web,28,32,-1,,False
+XGBoost,2618,Mirai,30,37,33,4.0,True
+XGBoost,2619,Web,24,32,26,6.0,True
+XGBoost,2622,DDoS,21,26,24,2.0,True
+XGBoost,2623,DDoS,29,35,33,2.0,True
+XGBoost,2624,Mirai,24,30,29,1.0,True
+XGBoost,2625,Web,21,27,24,3.0,True
+XGBoost,2626,Mirai,30,39,31,8.0,True
+XGBoost,2627,BruteForce,37,46,43,3.0,True
+XGBoost,2628,Mirai,21,32,27,5.0,True
+XGBoost,2630,Web,32,41,34,7.0,True
+XGBoost,2631,Spoofing,24,30,26,4.0,True
+XGBoost,2632,Mirai,28,35,31,4.0,True
+XGBoost,2633,Web,33,44,38,6.0,True
+XGBoost,2634,BruteForce,28,38,36,2.0,True
+XGBoost,2635,DoS,31,41,38,3.0,True
+XGBoost,2636,Web,27,38,31,7.0,True
+XGBoost,2638,Mirai,21,32,26,6.0,True
+XGBoost,2639,Spoofing,27,38,29,9.0,True
+XGBoost,2640,DoS,31,39,33,6.0,True
+XGBoost,2641,DDoS,36,43,39,4.0,True
+XGBoost,2642,BruteForce,23,28,26,2.0,True
+XGBoost,2643,Mirai,27,31,30,1.0,True
+XGBoost,2644,Web,21,31,23,8.0,True
+XGBoost,2645,DoS,30,38,37,1.0,True
+XGBoost,2646,DDoS,33,40,35,5.0,True
+XGBoost,2648,Spoofing,32,36,34,2.0,True
+XGBoost,2649,Mirai,35,41,38,3.0,True
+XGBoost,2651,Mirai,37,46,42,4.0,True
+XGBoost,2652,DoS,35,47,37,10.0,True
+XGBoost,2653,DDoS,40,46,-1,,False
+XGBoost,2654,DoS,38,48,39,9.0,True
+XGBoost,2655,Web,27,37,29,8.0,True
+XGBoost,2657,Spoofing,26,36,33,3.0,True
+XGBoost,2658,DoS,40,46,44,2.0,True
+XGBoost,2659,Mirai,32,43,39,4.0,True
+XGBoost,2660,Web,36,42,37,5.0,True
+XGBoost,2662,Spoofing,30,39,31,8.0,True
+XGBoost,2666,BruteForce,25,29,27,2.0,True
+XGBoost,2668,Web,27,39,27,12.0,True
+XGBoost,2669,Mirai,22,27,24,3.0,True
+XGBoost,2671,Web,27,38,32,6.0,True
+XGBoost,2673,Spoofing,37,42,40,2.0,True
+XGBoost,2674,Mirai,26,32,29,3.0,True
+XGBoost,2676,DDoS,27,36,28,8.0,True
+XGBoost,2677,Spoofing,24,29,26,3.0,True
+XGBoost,2679,Mirai,25,32,27,5.0,True
+XGBoost,2680,DoS,34,44,39,5.0,True
+XGBoost,2683,Spoofing,28,33,31,2.0,True
+XGBoost,2684,Mirai,35,44,40,4.0,True
+XGBoost,2686,Mirai,35,43,38,5.0,True
+XGBoost,2687,BruteForce,30,40,34,6.0,True
+XGBoost,2691,BruteForce,23,32,28,4.0,True
+XGBoost,2694,DDoS,25,34,27,7.0,True
+XGBoost,2695,Spoofing,24,36,26,10.0,True
+XGBoost,2696,Mirai,25,32,27,5.0,True
+XGBoost,2699,Web,32,38,36,2.0,True
+XGBoost,2700,DoS,20,25,-1,,False
+XGBoost,2701,Spoofing,29,40,33,7.0,True
+XGBoost,2702,DoS,33,38,35,3.0,True
+XGBoost,2703,Mirai,37,45,38,7.0,True
+XGBoost,2704,Mirai,30,39,35,4.0,True
+XGBoost,2706,DDoS,35,46,40,6.0,True
+XGBoost,2707,BruteForce,32,36,35,1.0,True
+XGBoost,2708,Web,24,32,31,1.0,True
+XGBoost,2709,DDoS,27,33,29,4.0,True
+XGBoost,2710,Mirai,34,43,40,3.0,True
+XGBoost,2711,BruteForce,29,36,32,4.0,True
+XGBoost,2712,Spoofing,28,39,31,8.0,True
+XGBoost,2713,Web,31,40,32,8.0,True
+XGBoost,2716,DDoS,37,43,41,2.0,True
+XGBoost,2717,Spoofing,24,34,28,6.0,True
+XGBoost,2718,Spoofing,37,49,43,6.0,True
+XGBoost,2719,Mirai,28,40,36,4.0,True
+XGBoost,2720,Mirai,29,33,32,1.0,True
+XGBoost,2721,DDoS,20,31,26,5.0,True
+XGBoost,2722,Spoofing,25,33,25,8.0,True
+XGBoost,2724,Spoofing,22,34,27,7.0,True
+XGBoost,2725,Mirai,36,48,37,11.0,True
+XGBoost,2726,DDoS,39,49,45,4.0,True
+XGBoost,2727,DDoS,21,27,26,1.0,True
+XGBoost,2728,BruteForce,31,37,34,3.0,True
+XGBoost,2729,Spoofing,37,49,39,10.0,True
+XGBoost,2730,Spoofing,39,43,40,3.0,True
+XGBoost,2731,Spoofing,38,42,40,2.0,True
+XGBoost,2732,Web,22,33,24,9.0,True
+XGBoost,2733,Mirai,36,41,38,3.0,True
+XGBoost,2734,DoS,22,31,22,9.0,True
+XGBoost,2737,BruteForce,23,27,-1,,False
+XGBoost,2738,Mirai,23,29,26,3.0,True
+XGBoost,2740,DDoS,26,37,33,4.0,True
+XGBoost,2743,Web,29,33,29,4.0,True
+XGBoost,2745,DDoS,30,35,31,4.0,True
+XGBoost,2746,Spoofing,38,48,45,3.0,True
+XGBoost,2747,DDoS,22,34,23,11.0,True
+XGBoost,2748,Spoofing,28,33,-1,,False
+XGBoost,2749,Mirai,20,32,26,6.0,True
+XGBoost,2750,BruteForce,22,34,27,7.0,True
+XGBoost,2751,DoS,33,38,36,2.0,True
+XGBoost,2752,Mirai,22,28,25,3.0,True
+XGBoost,2753,DoS,27,33,30,3.0,True
+XGBoost,2755,DDoS,22,31,26,5.0,True
+XGBoost,2757,Mirai,22,29,26,3.0,True
+XGBoost,2758,DDoS,23,34,28,6.0,True
+XGBoost,2759,Spoofing,21,30,27,3.0,True
+XGBoost,2760,Mirai,22,30,24,6.0,True
+XGBoost,2762,Web,39,46,41,5.0,True
+XGBoost,2763,DDoS,28,39,33,6.0,True
+XGBoost,2765,DoS,40,48,41,7.0,True
+XGBoost,2766,DDoS,25,36,31,5.0,True
+XGBoost,2767,Web,23,31,27,4.0,True
+XGBoost,2769,BruteForce,37,47,41,6.0,True
+XGBoost,2770,Mirai,39,47,40,7.0,True
+XGBoost,2773,Web,28,34,30,4.0,True
+XGBoost,2775,Mirai,40,52,45,7.0,True
+XGBoost,2777,Web,32,38,36,2.0,True
+XGBoost,2779,BruteForce,25,29,28,1.0,True
+XGBoost,2780,Mirai,25,35,27,8.0,True
+XGBoost,2781,Mirai,38,48,41,7.0,True
+XGBoost,2782,DDoS,20,26,-1,,False
+XGBoost,2783,DoS,30,34,-1,,False
+XGBoost,2784,Spoofing,34,41,38,3.0,True
+XGBoost,2785,Mirai,32,41,33,8.0,True
+XGBoost,2786,DDoS,27,34,28,6.0,True
+XGBoost,2788,DoS,20,27,23,4.0,True
+XGBoost,2790,DDoS,28,34,30,4.0,True
+XGBoost,2791,Mirai,25,30,27,3.0,True
+XGBoost,2792,DoS,32,37,35,2.0,True
+XGBoost,2793,Spoofing,39,45,43,2.0,True
+XGBoost,2794,Web,38,48,39,9.0,True
+XGBoost,2795,DoS,23,31,28,3.0,True
+XGBoost,2796,Web,33,38,-1,,False
+XGBoost,2798,BruteForce,34,39,36,3.0,True
+XGBoost,2801,BruteForce,28,37,32,5.0,True
+XGBoost,2802,Spoofing,32,37,35,2.0,True
+XGBoost,2803,Mirai,26,32,30,2.0,True
+XGBoost,2806,Web,25,36,27,9.0,True
+XGBoost,2807,Spoofing,33,44,38,6.0,True
+XGBoost,2808,DoS,23,34,26,8.0,True
+XGBoost,2809,Spoofing,36,42,38,4.0,True
+XGBoost,2813,Spoofing,40,50,47,3.0,True
+XGBoost,2814,Spoofing,25,29,28,1.0,True
+XGBoost,2815,Mirai,29,36,34,2.0,True
+XGBoost,2817,DoS,21,30,22,8.0,True
+XGBoost,2819,Web,27,36,29,7.0,True
+XGBoost,2820,Spoofing,32,43,36,7.0,True
+XGBoost,2821,DoS,30,40,32,8.0,True
+XGBoost,2822,DDoS,24,36,30,6.0,True
+XGBoost,2824,Mirai,33,43,37,6.0,True
+XGBoost,2826,Mirai,40,50,45,5.0,True
+XGBoost,2827,DDoS,35,43,-1,,False
+XGBoost,2828,DoS,28,33,31,2.0,True
+XGBoost,2829,BruteForce,36,48,40,8.0,True
+XGBoost,2830,Web,32,43,35,8.0,True
+XGBoost,2831,DoS,24,36,29,7.0,True
+XGBoost,2832,DoS,35,40,37,3.0,True
+XGBoost,2834,DoS,38,48,40,8.0,True
+XGBoost,2835,Web,36,48,38,10.0,True
+XGBoost,2836,Spoofing,35,47,38,9.0,True
+XGBoost,2837,Mirai,23,27,25,2.0,True
+XGBoost,2838,Mirai,23,27,24,3.0,True
+XGBoost,2839,DDoS,24,33,27,6.0,True
+XGBoost,2841,Spoofing,21,31,26,5.0,True
+XGBoost,2842,BruteForce,27,31,28,3.0,True
+XGBoost,2843,BruteForce,34,43,36,7.0,True
+XGBoost,2844,BruteForce,24,34,26,8.0,True
+XGBoost,2846,DDoS,33,37,-1,,False
+XGBoost,2847,BruteForce,30,37,31,6.0,True
+XGBoost,2848,DoS,36,45,37,8.0,True
+XGBoost,2850,Web,36,43,41,2.0,True
+XGBoost,2851,DDoS,32,39,33,6.0,True
+XGBoost,2853,DoS,32,42,33,9.0,True
+XGBoost,2858,Spoofing,39,51,40,11.0,True
+XGBoost,2859,BruteForce,30,38,37,1.0,True
+XGBoost,2862,BruteForce,30,34,-1,,False
+XGBoost,2863,Spoofing,21,27,23,4.0,True
+XGBoost,2864,DoS,40,48,44,4.0,True
+XGBoost,2865,DoS,39,50,40,10.0,True
+XGBoost,2867,BruteForce,27,31,-1,,False
+XGBoost,2868,Mirai,40,52,41,11.0,True
+XGBoost,2869,Mirai,38,49,41,8.0,True
+XGBoost,2870,Mirai,35,41,39,2.0,True
+XGBoost,2872,BruteForce,26,37,29,8.0,True
+XGBoost,2873,Spoofing,24,36,33,3.0,True
+XGBoost,2874,Spoofing,21,33,24,9.0,True
+XGBoost,2875,Spoofing,26,32,-1,,False
+XGBoost,2876,Spoofing,38,50,44,6.0,True
+XGBoost,2877,DoS,32,38,33,5.0,True
+XGBoost,2878,Web,30,36,33,3.0,True
+XGBoost,2879,Web,35,47,39,8.0,True
+XGBoost,2881,Mirai,36,45,37,8.0,True
+XGBoost,2882,Web,37,46,41,5.0,True
+XGBoost,2883,BruteForce,31,43,32,11.0,True
+XGBoost,2884,Spoofing,28,40,29,11.0,True
+XGBoost,2885,DoS,38,48,41,7.0,True
+XGBoost,2887,Mirai,40,47,45,2.0,True
+XGBoost,2888,Mirai,26,38,29,9.0,True
+XGBoost,2891,Spoofing,27,34,32,2.0,True
+XGBoost,2892,Web,29,37,34,3.0,True
+XGBoost,2893,Web,27,35,28,7.0,True
+XGBoost,2896,BruteForce,33,37,35,2.0,True
+XGBoost,2898,Mirai,23,31,24,7.0,True
+XGBoost,2900,Web,23,35,25,10.0,True
+XGBoost,2901,Spoofing,23,27,26,1.0,True
+XGBoost,2902,BruteForce,21,25,22,3.0,True
+XGBoost,2903,DoS,30,42,33,9.0,True
+XGBoost,2904,Web,35,44,42,2.0,True
+XGBoost,2905,DoS,36,44,39,5.0,True
+XGBoost,2906,Spoofing,38,43,39,4.0,True
+XGBoost,2907,DoS,26,38,32,6.0,True
+XGBoost,2908,DoS,24,35,32,3.0,True
+XGBoost,2909,DDoS,31,40,35,5.0,True
+XGBoost,2910,Spoofing,25,32,31,1.0,True
+XGBoost,2911,Mirai,26,36,29,7.0,True
+XGBoost,2913,BruteForce,31,39,32,7.0,True
+XGBoost,2915,Mirai,20,27,21,6.0,True
+XGBoost,2916,DoS,37,49,41,8.0,True
+XGBoost,2917,DoS,31,42,34,8.0,True
+XGBoost,2919,Mirai,29,37,33,4.0,True
+XGBoost,2921,Web,36,45,41,4.0,True
+XGBoost,2922,Mirai,26,36,31,5.0,True
+XGBoost,2923,BruteForce,34,46,38,8.0,True
+XGBoost,2924,BruteForce,22,29,26,3.0,True
+XGBoost,2925,Spoofing,20,25,23,2.0,True
+XGBoost,2926,BruteForce,21,28,22,6.0,True
+XGBoost,2928,Mirai,22,31,27,4.0,True
+XGBoost,2932,BruteForce,25,35,28,7.0,True
+XGBoost,2934,DDoS,26,37,27,10.0,True
+XGBoost,2935,Web,31,35,34,1.0,True
+XGBoost,2936,DoS,25,32,30,2.0,True
+XGBoost,2937,BruteForce,36,43,41,2.0,True
+XGBoost,2941,Web,20,32,23,9.0,True
+XGBoost,2944,DoS,23,29,28,1.0,True
+XGBoost,2945,Spoofing,35,44,39,5.0,True
+XGBoost,2948,Web,21,30,23,7.0,True
+XGBoost,2951,BruteForce,28,35,-1,,False
+XGBoost,2956,Spoofing,20,24,23,1.0,True
+XGBoost,2957,Mirai,35,47,41,6.0,True
+XGBoost,2958,Mirai,27,32,29,3.0,True
+XGBoost,2959,Spoofing,37,43,41,2.0,True
+XGBoost,2961,Mirai,30,34,-1,,False
+XGBoost,2962,DoS,32,42,35,7.0,True
+XGBoost,2963,DoS,39,49,43,6.0,True
+XGBoost,2964,Spoofing,24,28,-1,,False
+XGBoost,2965,DDoS,28,40,30,10.0,True
+XGBoost,2966,Spoofing,30,38,36,2.0,True
+XGBoost,2968,Spoofing,21,32,26,6.0,True
+XGBoost,2969,DoS,31,37,35,2.0,True
+XGBoost,2972,Web,24,29,27,2.0,True
+XGBoost,2974,DoS,27,38,30,8.0,True
+XGBoost,2975,Spoofing,22,30,27,3.0,True
+XGBoost,2976,DoS,23,29,27,2.0,True
+XGBoost,2977,DDoS,22,32,27,5.0,True
+XGBoost,2978,DDoS,28,37,30,7.0,True
+XGBoost,2979,DDoS,31,40,38,2.0,True
+XGBoost,2980,Mirai,20,26,22,4.0,True
+XGBoost,2981,DDoS,21,26,25,1.0,True
+XGBoost,2982,DDoS,26,32,-1,,False
+XGBoost,2984,Web,29,33,31,2.0,True
+XGBoost,2986,Spoofing,29,39,35,4.0,True
+XGBoost,2987,DDoS,40,49,43,6.0,True
+XGBoost,2990,DDoS,34,45,39,6.0,True
+XGBoost,2991,Spoofing,37,44,-1,,False
+XGBoost,2993,Spoofing,24,35,30,5.0,True
+XGBoost,2994,BruteForce,34,45,36,9.0,True
+XGBoost,2995,Spoofing,32,42,36,6.0,True
+XGBoost,2996,Web,39,43,42,1.0,True
+XGBoost,2997,DoS,25,36,30,6.0,True
+XGBoost,2998,BruteForce,26,38,27,11.0,True
+XGBoost,2999,Web,22,29,26,3.0,True
+Random Forest,2551,DoS,27,31,-1,,False
+Random Forest,2552,DoS,33,44,41,3.0,True
+Random Forest,2553,DoS,30,40,32,8.0,True
+Random Forest,2554,DoS,28,38,34,4.0,True
+Random Forest,2555,Web,23,31,28,3.0,True
+Random Forest,2556,BruteForce,22,28,27,1.0,True
+Random Forest,2559,Web,21,31,24,7.0,True
+Random Forest,2561,DoS,34,41,37,4.0,True
+Random Forest,2562,Web,26,37,30,7.0,True
+Random Forest,2563,DoS,28,34,31,3.0,True
+Random Forest,2565,Web,39,46,42,4.0,True
+Random Forest,2566,BruteForce,36,43,41,2.0,True
+Random Forest,2568,BruteForce,30,35,34,1.0,True
+Random Forest,2569,DoS,37,44,-1,,False
+Random Forest,2570,BruteForce,39,45,41,4.0,True
+Random Forest,2571,Mirai,25,29,28,1.0,True
+Random Forest,2572,DDoS,29,40,32,8.0,True
+Random Forest,2573,Mirai,34,38,-1,,False
+Random Forest,2574,BruteForce,28,33,31,2.0,True
+Random Forest,2576,DoS,23,29,27,2.0,True
+Random Forest,2577,Spoofing,39,50,42,8.0,True
+Random Forest,2578,Mirai,25,31,28,3.0,True
+Random Forest,2579,Web,36,42,39,3.0,True
+Random Forest,2580,DoS,27,34,-1,,False
+Random Forest,2582,BruteForce,39,49,43,6.0,True
+Random Forest,2583,DoS,40,45,41,4.0,True
+Random Forest,2584,DoS,38,44,42,2.0,True
+Random Forest,2585,DDoS,20,31,23,8.0,True
+Random Forest,2586,Spoofing,36,45,40,5.0,True
+Random Forest,2587,BruteForce,29,37,36,1.0,True
+Random Forest,2588,DDoS,27,35,33,2.0,True
+Random Forest,2589,DDoS,20,24,-1,,False
+Random Forest,2590,DoS,28,36,33,3.0,True
+Random Forest,2591,Mirai,21,33,24,9.0,True
+Random Forest,2594,DoS,26,38,33,5.0,True
+Random Forest,2595,BruteForce,24,29,-1,,False
+Random Forest,2596,DoS,38,49,41,8.0,True
+Random Forest,2597,Spoofing,25,33,30,3.0,True
+Random Forest,2598,DDoS,22,28,-1,,False
+Random Forest,2599,Mirai,32,38,34,4.0,True
+Random Forest,2600,BruteForce,25,31,30,1.0,True
+Random Forest,2601,Web,22,31,27,4.0,True
+Random Forest,2602,DoS,36,46,44,2.0,True
+Random Forest,2603,DoS,26,32,30,2.0,True
+Random Forest,2604,BruteForce,32,37,36,1.0,True
+Random Forest,2605,DoS,34,41,39,2.0,True
+Random Forest,2606,DDoS,35,43,38,5.0,True
+Random Forest,2607,Web,34,44,37,7.0,True
+Random Forest,2609,Mirai,34,46,38,8.0,True
+Random Forest,2610,Mirai,31,41,38,3.0,True
+Random Forest,2612,DoS,30,42,31,11.0,True
+Random Forest,2613,BruteForce,26,32,28,4.0,True
+Random Forest,2614,Mirai,38,50,40,10.0,True
+Random Forest,2615,DoS,40,47,45,2.0,True
+Random Forest,2616,Web,28,32,-1,,False
+Random Forest,2618,Mirai,30,37,35,2.0,True
+Random Forest,2619,Web,24,32,26,6.0,True
+Random Forest,2622,DDoS,21,26,25,1.0,True
+Random Forest,2623,DDoS,29,35,33,2.0,True
+Random Forest,2624,Mirai,24,30,29,1.0,True
+Random Forest,2625,Web,21,27,25,2.0,True
+Random Forest,2626,Mirai,30,39,31,8.0,True
+Random Forest,2627,BruteForce,37,46,43,3.0,True
+Random Forest,2628,Mirai,21,32,28,4.0,True
+Random Forest,2630,Web,32,41,34,7.0,True
+Random Forest,2631,Spoofing,24,30,26,4.0,True
+Random Forest,2632,Mirai,28,35,31,4.0,True
+Random Forest,2633,Web,33,44,34,10.0,True
+Random Forest,2634,BruteForce,28,38,35,3.0,True
+Random Forest,2635,DoS,31,41,38,3.0,True
+Random Forest,2636,Web,27,38,34,4.0,True
+Random Forest,2638,Mirai,21,32,26,6.0,True
+Random Forest,2639,Spoofing,27,38,30,8.0,True
+Random Forest,2640,DoS,31,39,34,5.0,True
+Random Forest,2641,DDoS,36,43,39,4.0,True
+Random Forest,2642,BruteForce,23,28,26,2.0,True
+Random Forest,2643,Mirai,27,31,30,1.0,True
+Random Forest,2644,Web,21,31,23,8.0,True
+Random Forest,2645,DoS,30,38,35,3.0,True
+Random Forest,2646,DDoS,33,40,35,5.0,True
+Random Forest,2648,Spoofing,32,36,34,2.0,True
+Random Forest,2649,Mirai,35,41,36,5.0,True
+Random Forest,2651,Mirai,37,46,42,4.0,True
+Random Forest,2652,DoS,35,47,41,6.0,True
+Random Forest,2653,DDoS,40,46,45,1.0,True
+Random Forest,2654,DoS,38,48,39,9.0,True
+Random Forest,2655,Web,27,37,29,8.0,True
+Random Forest,2657,Spoofing,26,36,34,2.0,True
+Random Forest,2658,DoS,40,46,44,2.0,True
+Random Forest,2659,Mirai,32,43,38,5.0,True
+Random Forest,2660,Web,36,42,37,5.0,True
+Random Forest,2662,Spoofing,30,39,31,8.0,True
+Random Forest,2666,BruteForce,25,29,26,3.0,True
+Random Forest,2668,Web,27,39,30,9.0,True
+Random Forest,2669,Mirai,22,27,25,2.0,True
+Random Forest,2671,Web,27,38,31,7.0,True
+Random Forest,2673,Spoofing,37,42,41,1.0,True
+Random Forest,2674,Mirai,26,32,29,3.0,True
+Random Forest,2676,DDoS,27,36,28,8.0,True
+Random Forest,2677,Spoofing,24,29,25,4.0,True
+Random Forest,2679,Mirai,25,32,28,4.0,True
+Random Forest,2680,DoS,34,44,37,7.0,True
+Random Forest,2683,Spoofing,28,33,31,2.0,True
+Random Forest,2684,Mirai,35,44,40,4.0,True
+Random Forest,2686,Mirai,35,43,40,3.0,True
+Random Forest,2687,BruteForce,30,40,34,6.0,True
+Random Forest,2691,BruteForce,23,32,26,6.0,True
+Random Forest,2694,DDoS,25,34,27,7.0,True
+Random Forest,2695,Spoofing,24,36,27,9.0,True
+Random Forest,2696,Mirai,25,32,26,6.0,True
+Random Forest,2699,Web,32,38,35,3.0,True
+Random Forest,2700,DoS,20,25,23,2.0,True
+Random Forest,2701,Spoofing,29,40,33,7.0,True
+Random Forest,2702,DoS,33,38,34,4.0,True
+Random Forest,2703,Mirai,37,45,38,7.0,True
+Random Forest,2704,Mirai,30,39,37,2.0,True
+Random Forest,2706,DDoS,35,46,40,6.0,True
+Random Forest,2707,BruteForce,32,36,34,2.0,True
+Random Forest,2708,Web,24,32,29,3.0,True
+Random Forest,2709,DDoS,27,33,29,4.0,True
+Random Forest,2710,Mirai,34,43,39,4.0,True
+Random Forest,2711,BruteForce,29,36,32,4.0,True
+Random Forest,2712,Spoofing,28,39,31,8.0,True
+Random Forest,2713,Web,31,40,32,8.0,True
+Random Forest,2716,DDoS,37,43,40,3.0,True
+Random Forest,2717,Spoofing,24,34,28,6.0,True
+Random Forest,2718,Spoofing,37,49,39,10.0,True
+Random Forest,2719,Mirai,28,40,35,5.0,True
+Random Forest,2720,Mirai,29,33,32,1.0,True
+Random Forest,2721,DDoS,20,31,26,5.0,True
+Random Forest,2722,Spoofing,25,33,25,8.0,True
+Random Forest,2724,Spoofing,22,34,26,8.0,True
+Random Forest,2725,Mirai,36,48,43,5.0,True
+Random Forest,2726,DDoS,39,49,44,5.0,True
+Random Forest,2727,DDoS,21,27,26,1.0,True
+Random Forest,2728,BruteForce,31,37,34,3.0,True
+Random Forest,2729,Spoofing,37,49,39,10.0,True
+Random Forest,2730,Spoofing,39,43,40,3.0,True
+Random Forest,2731,Spoofing,38,42,41,1.0,True
+Random Forest,2732,Web,22,33,24,9.0,True
+Random Forest,2733,Mirai,36,41,38,3.0,True
+Random Forest,2734,DoS,22,31,23,8.0,True
+Random Forest,2737,BruteForce,23,27,-1,,False
+Random Forest,2738,Mirai,23,29,26,3.0,True
+Random Forest,2740,DDoS,26,37,33,4.0,True
+Random Forest,2743,Web,29,33,30,3.0,True
+Random Forest,2745,DDoS,30,35,-1,,False
+Random Forest,2746,Spoofing,38,48,44,4.0,True
+Random Forest,2747,DDoS,22,34,23,11.0,True
+Random Forest,2748,Spoofing,28,33,-1,,False
+Random Forest,2749,Mirai,20,32,25,7.0,True
+Random Forest,2750,BruteForce,22,34,27,7.0,True
+Random Forest,2751,DoS,33,38,35,3.0,True
+Random Forest,2752,Mirai,22,28,24,4.0,True
+Random Forest,2753,DoS,27,33,30,3.0,True
+Random Forest,2755,DDoS,22,31,26,5.0,True
+Random Forest,2757,Mirai,22,29,25,4.0,True
+Random Forest,2758,DDoS,23,34,28,6.0,True
+Random Forest,2759,Spoofing,21,30,24,6.0,True
+Random Forest,2760,Mirai,22,30,28,2.0,True
+Random Forest,2762,Web,39,46,41,5.0,True
+Random Forest,2763,DDoS,28,39,33,6.0,True
+Random Forest,2765,DoS,40,48,41,7.0,True
+Random Forest,2766,DDoS,25,36,31,5.0,True
+Random Forest,2767,Web,23,31,27,4.0,True
+Random Forest,2769,BruteForce,37,47,42,5.0,True
+Random Forest,2770,Mirai,39,47,40,7.0,True
+Random Forest,2773,Web,28,34,30,4.0,True
+Random Forest,2775,Mirai,40,52,45,7.0,True
+Random Forest,2777,Web,32,38,34,4.0,True
+Random Forest,2779,BruteForce,25,29,28,1.0,True
+Random Forest,2780,Mirai,25,35,28,7.0,True
+Random Forest,2781,Mirai,38,48,42,6.0,True
+Random Forest,2782,DDoS,20,26,-1,,False
+Random Forest,2783,DoS,30,34,-1,,False
+Random Forest,2784,Spoofing,34,41,37,4.0,True
+Random Forest,2785,Mirai,32,41,33,8.0,True
+Random Forest,2786,DDoS,27,34,29,5.0,True
+Random Forest,2788,DoS,20,27,22,5.0,True
+Random Forest,2790,DDoS,28,34,30,4.0,True
+Random Forest,2791,Mirai,25,30,28,2.0,True
+Random Forest,2792,DoS,32,37,35,2.0,True
+Random Forest,2793,Spoofing,39,45,43,2.0,True
+Random Forest,2794,Web,38,48,41,7.0,True
+Random Forest,2795,DoS,23,31,27,4.0,True
+Random Forest,2796,Web,33,38,37,1.0,True
+Random Forest,2798,BruteForce,34,39,36,3.0,True
+Random Forest,2801,BruteForce,28,37,33,4.0,True
+Random Forest,2802,Spoofing,32,37,36,1.0,True
+Random Forest,2803,Mirai,26,32,30,2.0,True
+Random Forest,2806,Web,25,36,26,10.0,True
+Random Forest,2807,Spoofing,33,44,38,6.0,True
+Random Forest,2808,DoS,23,34,26,8.0,True
+Random Forest,2809,Spoofing,36,42,40,2.0,True
+Random Forest,2813,Spoofing,40,50,47,3.0,True
+Random Forest,2814,Spoofing,25,29,28,1.0,True
+Random Forest,2815,Mirai,29,36,34,2.0,True
+Random Forest,2817,DoS,21,30,22,8.0,True
+Random Forest,2819,Web,27,36,29,7.0,True
+Random Forest,2820,Spoofing,32,43,39,4.0,True
+Random Forest,2821,DoS,30,40,31,9.0,True
+Random Forest,2822,DDoS,24,36,29,7.0,True
+Random Forest,2824,Mirai,33,43,37,6.0,True
+Random Forest,2826,Mirai,40,50,45,5.0,True
+Random Forest,2827,DDoS,35,43,42,1.0,True
+Random Forest,2828,DoS,28,33,31,2.0,True
+Random Forest,2829,BruteForce,36,48,40,8.0,True
+Random Forest,2830,Web,32,43,38,5.0,True
+Random Forest,2831,DoS,24,36,28,8.0,True
+Random Forest,2832,DoS,35,40,38,2.0,True
+Random Forest,2834,DoS,38,48,40,8.0,True
+Random Forest,2835,Web,36,48,38,10.0,True
+Random Forest,2836,Spoofing,35,47,40,7.0,True
+Random Forest,2837,Mirai,23,27,25,2.0,True
+Random Forest,2838,Mirai,23,27,-1,,False
+Random Forest,2839,DDoS,24,33,25,8.0,True
+Random Forest,2841,Spoofing,21,31,27,4.0,True
+Random Forest,2842,BruteForce,27,31,29,2.0,True
+Random Forest,2843,BruteForce,34,43,36,7.0,True
+Random Forest,2844,BruteForce,24,34,26,8.0,True
+Random Forest,2846,DDoS,33,37,-1,,False
+Random Forest,2847,BruteForce,30,37,32,5.0,True
+Random Forest,2848,DoS,36,45,37,8.0,True
+Random Forest,2850,Web,36,43,41,2.0,True
+Random Forest,2851,DDoS,32,39,33,6.0,True
+Random Forest,2853,DoS,32,42,33,9.0,True
+Random Forest,2858,Spoofing,39,51,40,11.0,True
+Random Forest,2859,BruteForce,30,38,-1,,False
+Random Forest,2862,BruteForce,30,34,-1,,False
+Random Forest,2863,Spoofing,21,27,23,4.0,True
+Random Forest,2864,DoS,40,48,44,4.0,True
+Random Forest,2865,DoS,39,50,41,9.0,True
+Random Forest,2867,BruteForce,27,31,30,1.0,True
+Random Forest,2868,Mirai,40,52,41,11.0,True
+Random Forest,2869,Mirai,38,49,41,8.0,True
+Random Forest,2870,Mirai,35,41,-1,,False
+Random Forest,2872,BruteForce,26,37,30,7.0,True
+Random Forest,2873,Spoofing,24,36,33,3.0,True
+Random Forest,2874,Spoofing,21,33,24,9.0,True
+Random Forest,2875,Spoofing,26,32,-1,,False
+Random Forest,2876,Spoofing,38,50,43,7.0,True
+Random Forest,2877,DoS,32,38,34,4.0,True
+Random Forest,2878,Web,30,36,33,3.0,True
+Random Forest,2879,Web,35,47,42,5.0,True
+Random Forest,2881,Mirai,36,45,39,6.0,True
+Random Forest,2882,Web,37,46,40,6.0,True
+Random Forest,2883,BruteForce,31,43,32,11.0,True
+Random Forest,2884,Spoofing,28,40,29,11.0,True
+Random Forest,2885,DoS,38,48,41,7.0,True
+Random Forest,2887,Mirai,40,47,44,3.0,True
+Random Forest,2888,Mirai,26,38,29,9.0,True
+Random Forest,2891,Spoofing,27,34,32,2.0,True
+Random Forest,2892,Web,29,37,31,6.0,True
+Random Forest,2893,Web,27,35,28,7.0,True
+Random Forest,2896,BruteForce,33,37,35,2.0,True
+Random Forest,2898,Mirai,23,31,24,7.0,True
+Random Forest,2900,Web,23,35,26,9.0,True
+Random Forest,2901,Spoofing,23,27,26,1.0,True
+Random Forest,2902,BruteForce,21,25,22,3.0,True
+Random Forest,2903,DoS,30,42,34,8.0,True
+Random Forest,2904,Web,35,44,42,2.0,True
+Random Forest,2905,DoS,36,44,38,6.0,True
+Random Forest,2906,Spoofing,38,43,41,2.0,True
+Random Forest,2907,DoS,26,38,31,7.0,True
+Random Forest,2908,DoS,24,35,32,3.0,True
+Random Forest,2909,DDoS,31,40,35,5.0,True
+Random Forest,2910,Spoofing,25,32,31,1.0,True
+Random Forest,2911,Mirai,26,36,29,7.0,True
+Random Forest,2913,BruteForce,31,39,31,8.0,True
+Random Forest,2915,Mirai,20,27,21,6.0,True
+Random Forest,2916,DoS,37,49,41,8.0,True
+Random Forest,2917,DoS,31,42,37,5.0,True
+Random Forest,2919,Mirai,29,37,34,3.0,True
+Random Forest,2921,Web,36,45,41,4.0,True
+Random Forest,2922,Mirai,26,36,29,7.0,True
+Random Forest,2923,BruteForce,34,46,38,8.0,True
+Random Forest,2924,BruteForce,22,29,25,4.0,True
+Random Forest,2925,Spoofing,20,25,23,2.0,True
+Random Forest,2926,BruteForce,21,28,22,6.0,True
+Random Forest,2928,Mirai,22,31,28,3.0,True
+Random Forest,2932,BruteForce,25,35,28,7.0,True
+Random Forest,2934,DDoS,26,37,31,6.0,True
+Random Forest,2935,Web,31,35,33,2.0,True
+Random Forest,2936,DoS,25,32,30,2.0,True
+Random Forest,2937,BruteForce,36,43,41,2.0,True
+Random Forest,2941,Web,20,32,23,9.0,True
+Random Forest,2944,DoS,23,29,-1,,False
+Random Forest,2945,Spoofing,35,44,38,6.0,True
+Random Forest,2948,Web,21,30,24,6.0,True
+Random Forest,2951,BruteForce,28,35,-1,,False
+Random Forest,2956,Spoofing,20,24,23,1.0,True
+Random Forest,2957,Mirai,35,47,40,7.0,True
+Random Forest,2958,Mirai,27,32,29,3.0,True
+Random Forest,2959,Spoofing,37,43,40,3.0,True
+Random Forest,2961,Mirai,30,34,-1,,False
+Random Forest,2962,DoS,32,42,35,7.0,True
+Random Forest,2963,DoS,39,49,44,5.0,True
+Random Forest,2964,Spoofing,24,28,-1,,False
+Random Forest,2965,DDoS,28,40,30,10.0,True
+Random Forest,2966,Spoofing,30,38,36,2.0,True
+Random Forest,2968,Spoofing,21,32,27,5.0,True
+Random Forest,2969,DoS,31,37,35,2.0,True
+Random Forest,2972,Web,24,29,27,2.0,True
+Random Forest,2974,DoS,27,38,32,6.0,True
+Random Forest,2975,Spoofing,22,30,24,6.0,True
+Random Forest,2976,DoS,23,29,27,2.0,True
+Random Forest,2977,DDoS,22,32,26,6.0,True
+Random Forest,2978,DDoS,28,37,33,4.0,True
+Random Forest,2979,DDoS,31,40,37,3.0,True
+Random Forest,2980,Mirai,20,26,22,4.0,True
+Random Forest,2981,DDoS,21,26,24,2.0,True
+Random Forest,2982,DDoS,26,32,31,1.0,True
+Random Forest,2984,Web,29,33,31,2.0,True
+Random Forest,2986,Spoofing,29,39,32,7.0,True
+Random Forest,2987,DDoS,40,49,42,7.0,True
+Random Forest,2990,DDoS,34,45,38,7.0,True
+Random Forest,2991,Spoofing,37,44,43,1.0,True
+Random Forest,2993,Spoofing,24,35,29,6.0,True
+Random Forest,2994,BruteForce,34,45,36,9.0,True
+Random Forest,2995,Spoofing,32,42,36,6.0,True
+Random Forest,2996,Web,39,43,-1,,False
+Random Forest,2997,DoS,25,36,30,6.0,True
+Random Forest,2998,BruteForce,26,38,27,11.0,True
+Random Forest,2999,Web,22,29,26,3.0,True

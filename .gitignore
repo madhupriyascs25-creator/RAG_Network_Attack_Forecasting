@@ -1,0 +1,37 @@
+# Local source data and generated processing artifacts
+/data/
+
+# Trained models, indexes, and metadata are not needed by the dashboard
+/models/
+
+# Dashboard outputs are required and must remain trackable
+!results/
+!results/**
+
+# Virtual environments and Python caches
+.venv/
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Credentials and local Streamlit secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+credentials.json
+*_credentials.*
+*.token
+*.secret
+*.pem
+*.key
+
+# Archives and temporary files
+*.zip
+*.tmp
+*.log
+/MTech_Project_Report.docx

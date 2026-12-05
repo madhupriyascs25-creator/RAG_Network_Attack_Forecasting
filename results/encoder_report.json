@@ -1,0 +1,95 @@
+{
+  "backend": "XGBoost",
+  "classes": [
+    "Benign",
+    "BruteForce",
+    "DDoS",
+    "DoS",
+    "Mirai",
+    "Recon-HostDiscovery",
+    "Recon-OSScan",
+    "Recon-PingSweep",
+    "Recon-PortScan",
+    "Spoofing",
+    "VulnerabilityScan",
+    "Web"
+  ],
+  "train_rows": 193263,
+  "test_rows": 31217,
+  "accuracy": 0.8804497549412179,
+  "macro_f1": 0.8555317827926167,
+  "per_class": {
+    "Benign": {
+      "precision": 0.7862507221259387,
+      "recall": 0.9073333333333333,
+      "f1-score": 0.8424636335499845,
+      "support": 3000.0
+    },
+    "BruteForce": {
+      "precision": 0.9131707317073171,
+      "recall": 0.6822157434402333,
+      "f1-score": 0.7809762202753442,
+      "support": 1372.0
+    },
+    "DDoS": {
+      "precision": 0.9993326659993327,
+      "recall": 0.9983333333333333,
+      "f1-score": 0.9988327497081875,
+      "support": 3000.0
+    },
+    "DoS": {
+      "precision": 0.9993331110370124,
+      "recall": 0.999,
+      "f1-score": 0.9991665277546258,
+      "support": 3000.0
+    },
+    "Mirai": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3000.0
+    },
+    "Recon-HostDiscovery": {
+      "precision": 0.8698921216083687,
+      "recall": 0.887,
+      "f1-score": 0.8783627661330252,
+      "support": 3000.0
+    },
+    "Recon-OSScan": {
+      "precision": 0.7858472998137802,
+      "recall": 0.7033333333333334,
+      "f1-score": 0.7423043095866315,
+      "support": 3000.0
+    },
+    "Recon-PingSweep": {
+      "precision": 0.8939393939393939,
+      "recall": 0.4957983193277311,
+      "f1-score": 0.6378378378378379,
+      "support": 238.0
+    },
+    "Recon-PortScan": {
+      "precision": 0.7527768962234211,
+      "recall": 0.7906666666666666,
+      "f1-score": 0.7712567062266298,
+      "support": 3000.0
+    },
+    "Spoofing": {
+      "precision": 0.7708271568336792,
+      "recall": 0.8666666666666667,
+      "f1-score": 0.8159422563941628,
+      "support": 3000.0
+    },
+    "VulnerabilityScan": {
+      "precision": 0.9986671109630123,
+      "recall": 0.999,
+      "f1-score": 0.9988335277453758,
+      "support": 3000.0
+    },
+    "Web": {
+      "precision": 0.8474067723960566,
+      "recall": 0.7583429228998849,
+      "f1-score": 0.8004048582995952,
+      "support": 2607.0
+    }
+  }
+}
