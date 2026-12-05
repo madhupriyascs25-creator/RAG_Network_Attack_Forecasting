@@ -3,4 +3,4 @@ base = "light"
 primaryColor = "#257de0"
 
 [server]
-headless = false
+headless = true

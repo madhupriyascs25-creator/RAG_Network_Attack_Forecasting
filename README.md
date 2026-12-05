@@ -126,7 +126,7 @@ Running `setup_and_run.py` scans the local dataset, builds the knowledge base an
 4. Select Python 3.11.
 5. Deploy. The dashboard dependency manifest is `app/requirements.txt`.
 
-The repository must include all files listed under **Dashboard result files** in [DEPLOY.md](DEPLOY.md). The root pipeline dependencies, original dataset, model files, and FAISS index are not needed by Streamlit Cloud.
+The repository must include all files listed under **Dashboard result files** in [DEPLOY.md](DEPLOY.md). The project `.gitignore` explicitly allows the results directory. Headless mode is enabled in `.streamlit/config.toml` for the non-interactive Cloud runner. The root pipeline dependencies, original dataset, model files, and FAISS index are not needed by Streamlit Cloud.
 
 ## Limitations
 

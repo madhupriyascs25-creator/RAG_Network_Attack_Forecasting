@@ -44,6 +44,8 @@ This project is intended for the new public repository `RAG_Network_Attack_Forec
 
 The app's data paths are based on the project directory, not the current working directory. If required outputs are absent, it stops with a message naming the missing files. Optional encoder details are omitted when `encoder_report.json` is unavailable.
 
+`.streamlit/config.toml` enables headless mode so the non-interactive Cloud runner skips Streamlit's first-run email prompt.
+
 ## Post-deployment checks
 
 - Open the actual app URL and verify all four tabs render.
