@@ -2,8 +2,7 @@
 
 ## Live Application
 
-**Streamlit Dashboard:** [Open RAG Network Attack Forecasting Dashboard](STREAMLIT_APP_URL)<br>
-_Deployment pending — the link above is a placeholder and will be replaced after the app is published._
+**Streamlit Dashboard:** [Open RAG Network Attack Forecasting Dashboard](https://ragnetworkattackforecasting-caj2z5btzaw7uj2uqy2hcp.streamlit.app/)
 
 **GitHub repository:** [RAG_Network_Attack_Forecasting](https://github.com/madhupriyascs25-creator/RAG_Network_Attack_Forecasting)
 
